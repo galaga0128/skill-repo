@@ -146,7 +146,7 @@
   "stars_note": "스타 수는 레포 전체 수치이며 개별 스킬 수치가 아님. 2026-11-16 GitHub API·레포 페이지 직접 확인.",
   "stars_updated": "2026-11-30",
   "verified_date": "2026-11-30",
-  "version": "1.25-shared"
+  "version": "1.26-shared"
  },
  "skills": [
   {
@@ -13333,6 +13333,180 @@
    "source_repo": "tradermonty/claude-trading-skills",
    "stars": 7790,
    "when_to_use": "트레이딩 전략을 개발·백테스트·검증할 때, 과적합을 피하고 견고성을 확인할 때"
+  },
+  {
+   "id": "i-have-adhd",
+   "name": "i-have-adhd",
+   "category": "dev-method",
+   "purpose_ko": "ADHD 독자를 위해 출력을 재구성하는 스킬 — 다음 행동부터 제시하고, 다단계 작업을 번호로 매기며, 턴 간 상태를 재진술하고, 곁가지를 억제하고, 구체적인 시간 추정을 주며, 성과를 눈에 보이게 만든다. /i-have-adhd로 켜고 'stop adhd mode'로 끈다. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗함.",
+   "when_to_use": "긴 답변을 할 일 우선으로 정리해서 받고 싶을 때, 출력 형식을 ADHD 친화적으로 바꿀 때.",
+   "example": "\"/i-have-adhd\" → 이후 답변이 다음 행동 먼저, 단계 번호, 시간 추정 포함 형태로 바뀜",
+   "keywords": [
+    "ADHD",
+    "출력 형식",
+    "생산성",
+    "할 일 우선"
+   ],
+   "source_repo": "ayghri/i-have-adhd",
+   "skill_md_url": "https://github.com/ayghri/i-have-adhd/blob/main/skills/i-have-adhd/SKILL.md",
+   "install": "skills/i-have-adhd 폴더 복사. skills CLI로는 npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd.",
+   "license": "MIT",
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "requires": [],
+   "priority": "recommended",
+   "stars": 63030,
+   "citations": 0,
+   "citation_sources": []
+  },
+  {
+   "id": "opengame",
+   "name": "opengame",
+   "category": "game-dev",
+   "purpose_ko": "OpenGame으로 플레이 가능한 2D·3D·9:16 브라우저 게임을 만들고 리믹스·검증·플레이테스트·발행하는 스킬 — 재사용 2D 스프라이트·3D 모델 검색, Studio 에셋 미리보기, 로컬 OpenGame Studio와 stdio MCP 연결 설정을 포함한다. 레포 전체는 SKILL.md 430개의 대형 컬렉션인데 이 항목은 skills/opengame 단일 스킬만 스캔한 것이라, 컬렉션 전체 등록은 별도 결정이 필요하다. 검증 게이트 후보 가능. SkillSpector 0점 (단일 폴더 기준).",
+   "when_to_use": "브라우저 게임을 빠르게 프로토타이핑하거나 템플릿을 리믹스할 때.",
+   "example": "\"이 템플릿으로 2D 점프 게임 만들어줘\" → Studio에서 생성 → 헤드리스 플레이테스트 → 커버·트레일러 캡처",
+   "keywords": [
+    "게임 제작",
+    "브라우저 게임",
+    "OpenGame",
+    "프로토타이핑"
+   ],
+   "source_repo": "nexu-io/opengame",
+   "skill_md_url": "https://github.com/nexu-io/opengame/blob/main/skills/opengame/SKILL.md",
+   "install": "skills/opengame 폴더 복사. skills CLI로는 npx skills add https://github.com/nexu-io/opengame --skill opengame.",
+   "license": "Apache-2.0",
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "requires": [
+    "로컬 OpenGame Studio + MCP 연결 (스킬이 설정 안내)"
+   ],
+   "priority": "optional",
+   "stars": 3546,
+   "citations": 0,
+   "citation_sources": []
+  },
+  {
+   "id": "sciwrite",
+   "name": "sciwrite",
+   "category": "research",
+   "purpose_ko": "과학·공학 연구 글쓰기를 리뷰·편집하는 스킬 — 저널·학회 논문, 학위논문 챕터, 초록의 군더더기를 걷어내고, 문장·문단 구조를 고치며, 용어·약어·숫자 일관성을 점검한다. 라이선스가 CC-BY라 출처 표기가 필요하다. 검증 게이트 후보 가능. SkillSpector 21점, HIGH 1건은 범위 안내 문구 오인으로 실제 리스크 0건.",
+   "when_to_use": "논문·초록 원고를 다듬거나 일관성을 점검할 때 (연구).",
+   "example": "\"이 초록 다듬어줘\" → 핵심 결과 문장 명확화 → 구조·용어 일관성 점검",
+   "keywords": [
+    "논문",
+    "글쓰기 리뷰",
+    "초록",
+    "연구"
+   ],
+   "source_repo": "labarba/sciwrite",
+   "skill_md_url": "https://github.com/labarba/sciwrite/blob/main/skills/sciwrite/SKILL.md",
+   "install": "skills/sciwrite 폴더 복사. skills CLI로는 npx skills add https://github.com/labarba/sciwrite --skill sciwrite.",
+   "license": "CC-BY-4.0",
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "requires": [
+    "CC-BY 라이선스 — 사용 시 출처 표기"
+   ],
+   "priority": "recommended",
+   "stars": 1169,
+   "citations": 0,
+   "citation_sources": []
+  },
+  {
+   "id": "dashboard-design",
+   "name": "dashboard-design",
+   "category": "ui-design",
+   "purpose_ko": "깔끔하고 정직한 대시보드 UI를 설계하는 스킬 — KPI 카드, 차트, 히트맵, 퍼널, 코호트 그리드, 업타임 바, 리더보드, 날짜 범위 선택, 필터, 빈 상태·로딩 상태, 10개 플레이북(SaaS 매출·제품·이커머스·광고·AI 사용량·운영·지원·금융·학교)과 8개 레이아웃, 스크린샷 QA까지 다룬다. 참조 12개 패키지. 검증 게이트 후보 가능. SkillSpector 32점, HIGH 1건은 부분 분석 한계 오인으로 실제 리스크 0건.",
+   "when_to_use": "분석·매출·운영 대시보드나 데이터 중심 화면을 만들거나 리디자인·비평할 때 (디자인팀·개발팀).",
+   "example": "\"SaaS 매출 대시보드 설계해줘\" → 플레이북 선택 → KPI·차트 레이아웃 제안 → 스크린샷 QA",
+   "keywords": [
+    "대시보드",
+    "UI 디자인",
+    "KPI",
+    "차트",
+    "디자인팀"
+   ],
+   "source_repo": "abdiraimov-otabek/dashboard-design-skill",
+   "skill_md_url": "https://github.com/abdiraimov-otabek/dashboard-design-skill/blob/main/skills/dashboard-design/SKILL.md",
+   "install": "skills/dashboard-design 폴더를 references 포함 패키지째 복사. skills CLI로는 npx skills add https://github.com/abdiraimov-otabek/dashboard-design-skill --skill dashboard-design.",
+   "license": "MIT",
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "requires": [
+    "references 포함 패키지 구조 그대로 복사"
+   ],
+   "priority": "recommended",
+   "stars": 1231,
+   "citations": 0,
+   "citation_sources": []
+  },
+  {
+   "id": "graphify",
+   "name": "graphify",
+   "category": "dev-method",
+   "purpose_ko": "코드베이스·아키텍처·파일 관계·프로젝트 내용에 대한 질문을 지식 그래프로 답하는 스킬 — 코드·문서·논문·이미지·영상을 지속 가능한 지식 그래프로 바꾸고 god 노드·커뮤니티 탐지·query/path/explain 도구를 제공한다. graphify-out/ 출력 폴더를 만들고 자기 임시 파일을 정리한다. SKILL.md가 50KB로 크고 스캔 커버리지는 88.9%다. 검증 게이트 후보 가능. SkillSpector 100점이었으나 HIGH 7건 전수 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건. 제외된 graphify-labs/graphify와 별개 레포다.",
+   "when_to_use": "대규모 코드베이스 구조를 파악하거나 프로젝트 문서 간 관계를 탐색할 때.",
+   "example": "\"이 레포 아키텍처 설명해줘\" → 지식 그래프 생성 → god 노드·커뮤니티 중심 설명",
+   "keywords": [
+    "지식 그래프",
+    "코드베이스",
+    "아키텍처",
+    "GraphRAG"
+   ],
+   "source_repo": "safishamsi/graphify",
+   "skill_md_url": "https://github.com/safishamsi/graphify/blob/main/skills/graphify/SKILL.md",
+   "install": "skills/graphify 폴더 복사. skills CLI로는 npx skills add https://github.com/safishamsi/graphify --skill graphify.",
+   "license": "Apache-2.0",
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "requires": [
+    "graphify-out/ 출력 폴더 생성됨"
+   ],
+   "priority": "recommended",
+   "stars": 154999,
+   "citations": 0,
+   "citation_sources": []
+  },
+  {
+   "id": "book-to-skill",
+   "name": "book-to-skill",
+   "category": "automation-meta",
+   "purpose_ko": "책·문서를 스킬로 변환하는 메타 스킬 — 로컬 책 파일(PDF/EPUB/DOCX 등)을 파싱하는 Python 패키지를 포함한다. 선택적 원격 MCP 검색 모드를 쓰면 libgen-mcp 설치와 호스트 MCP 설정 병합이 동반되며 사용자 동의가 전제라고 명시돼 있다. 스킬을 생성·설치하는 메타 스킬이라 생성물 확인이 필요하다. 패키지 구조, 참조 2개 실재. 검증 게이트 후보 가능. SkillSpector 100점이었으나 HIGH 52건 전수 확인 결과 대부분 tests/ 인젝션 시뮬레이션 픽스처·테스트 셋업이고 나머지도 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "when_to_use": "책이나 긴 문서를 에이전트 스킬로 변환하고 싶을 때.",
+   "example": "\"이 PDF를 스킬로 만들어줘\" → 문서 파싱 → SKILL.md 초안 생성 → 생성물 확인",
+   "keywords": [
+    "책 변환",
+    "스킬 생성",
+    "메타 스킬",
+    "문서"
+   ],
+   "source_repo": "virgiliojr94/book-to-skill",
+   "skill_md_url": "https://github.com/virgiliojr94/book-to-skill/blob/main/SKILL.md",
+   "install": "레포 루트 SKILL.md와 패키지를 통째로 복사. skills CLI로는 npx skills add https://github.com/virgiliojr94/book-to-skill --skill book-to-skill.",
+   "license": "MIT",
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "requires": [
+    "Python 환경 (책 파일 파싱용)",
+    "원격 MCP 검색 모드 사용 시 libgen-mcp 설치 + MCP 설정 병합 (선택)"
+   ],
+   "priority": "recommended",
+   "stars": 39303,
+   "citations": 0,
+   "citation_sources": []
   }
  ]
 }
