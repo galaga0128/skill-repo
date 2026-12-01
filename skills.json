@@ -110,7 +110,7 @@
   "citations_note": "citations는 우리 DB가 수집한 출처에서 해당 스킬을 언급·추천한 외부 출처 수(출처당 1회, 자신의 홈 레포 제외, 전 세계 인용 횟수 아님).",
   "citations_updated": "2026-11-09",
   "evaluation_note": "별점(5점 만점)은 어떤 출처에서도 확인되지 않아 지어내지 않음. evaluation은 스타 수(레포 전체 수치)·최근 활동·중복 추천·장단점으로 신뢰도 높음/보통/낮음과 총평(추천/보통/주의)을 매김. 25개 핵심 스킬에만 있음.",
-  "notes": "2026-11-30 신규 후보 83건 중 1순위 6개 스캔 완료 후 등록(v1.26, 사용자 선택 \"둘 다 해줘\"): i-have-adhd·opengame· sciwrite·dashboard-design·graphify·book-to-skill. SkillSpector: i-have-adhd 0·opengame 0·sciwrite 21·dashboard-design 32·graphify 100·book-to-skill 100, HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0. 나머지 61건 스캔 재개 중. 2026-11-30 권장 5건 등록(v1.25, 사용자 선택 '권장 5건만 등록'): fast-anything(★1,889)·openmotion(★15,322)·launch-review(★10,069)·hf-mem(★11,383)·claude-trading-skills(컬렉션 74개, ★7,790). 11-23 게이트 통과 + 11-30 SkillSpector 스캔 실제 리스크 0건(fast-anything 0점·launch-review 13점·hf-mem 6점·openmotion 40점·claude-trading 최대 100점이나 전부 과탐/본질 기능). 주의 문구 반영(openmotion 원격 클라우드 MCP 연결·claude-trading 벤더 API 키·미국 시장 중심·launch-review 플러그인 설정 필요). 스캔 백로그는 109건에서 5건 해소. 2026-11-30 주간 갱신(v1.24): 신규 등록 0건 — SkillSpector 스캔이 실행 위험 검사로 보류 중이고 사용자 확인이 없어 게이트 통과 후보를 전부 이월(이전 26건 + 이번 주 신규 83건 = 스캔 대기 109건). 스타 수만 갱신(주요 소스 15개 레포, 약 90개 항목 — anthropics/skills ★202,330, obra/superpowers ★329,878 등). swarms는 README에 MIT 표기가 생겼으나 LICENSE 파일이 없어 게이트 FAIL, 제외 유지(★252). GeekNews Weekly 386호 스킬 후보 0건, 385호는 큐레이션 목록 미취득으로 다음 주 재확인. 참조 자료 +2건(references.json v1.2, 7개): openapi-directory(CC0), awesome-ai-system-prompts(MIT). 2026-11-24 9건 추가(v1.23, 사용자 선택 '9건 전부 등록'): ffmpeg-skill(★9,711, recommended)·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건(bradfrost-skills·boring-marketing-skills·graphed-marketing-skills·vane-gpt-image-skills). 11-23 게이트 통과 + SkillSpector 실제 리스크 0건(스캔·원문 확인 완료). 주의 문구 7건 항목에 반영(ffmpeg 버전 고정 설치·material-design-3-ui curl|bash·bradfrost 훅 병합·graphed CLI 로그인·클라우드 배포·boring 벤더 API 키·vane update_skills.py 재실행·boring 참조 1개 미확인). skill-finder ★1로 신뢰도 낮음 명시. ffmpeg 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 2026-11-24 k-skill 잔여 3개 추가(v1.22, 사용자 선택 \"2건 + localdata\"): korean-jangbu-for(업스트림 Apache-2.0)·popbill·localdata-business-status. 게이트 전부 주의 후 후보 가능(스텁). SkillSpector: jangbu 56·popbill 65·localdata 38, HIGH 전수 확인 결과 전부 과탐으로 실제 리스크 0. 2026-11-23 주간 갱신(v1.21): 신규 6개 — rust-anything(upstar 주간 1위, ★7,993, recommended)·tarot(중국어 전용, life 카테고리 신설)·antialgorithm·inference-optimisation·brief2mp4·unslop-ui. 발견 출처 15건 스캔 전부 완료(실제 리스크 0건) — v1.21에는 그중 6건만 등록하고 나머지 9건(ffmpeg-skill·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건)은 원문 검토 완료 상태로 다음 주 등록 검토(주의 문구 7건). 나머지 후보 26건(주요 소스 21건 + 부모 검증 5건)은 클론·스캔 과정의 실행 위험(execution-risk) 보안 검사 차단으로 스캔 미완료 — 사용자 확인 후 다음 주에 재개. ffmpeg-skill은 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 미결: swarms 라이선스 여전히 없음(제외 유지, ★250). k-skill 3종 클론 방식 재스캔 완료 — 11-20과 점수·발견 완전 동일(45/38/45, 실제 리스크 0). GeekNews Weekly 384호 확인(스킬 후보 0건), 385호는 다음 주. upstar 지난주 1위 레포는 식별 불가로 종결. System-Prompt-Library는 라이선스 미명시로 참조 자료 등록 불가. react-native-guidelines 항목 이름·경로 정정(vercel-react-native-skills). k-skill 컬렉션 135개→134개(SKILL.md 실측)·★8,490. 2026-11-20 디자인팀·어도비 계열 6개 추가(v1.20, 사용자 선택 — MCP 서버 5개는 제외): logo-design(★7,373, recommended)·after-effects(aedev)·aftereffects-cli·aftereffects-declarative·adobe-products·adobe-plugin-development. 검증 게이트 통과(4개 전 항목 PASS, 2개 이름 표기 WARN만). SkillSpector: logo-design 100·after-effects 100·adobe-plugin-development 76은 HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0, 나머지 3개 0점. after-effects(aedev)는 macOS 전용. 2026-11-20 k-skill 개별 스킬 3개 추가(v1.19, 사용자 승인): nts-tax-delinquency·biz-health-check(business)·korean-law-search(legal — 한국 법령 검색 갭 해소). 셋 다 검증 게이트 주의 후 후보 가능·SkillSpector 38점(HIGH 2건 스텁 기인, 실제 리스크 0). 스캔은 클론 실패로 API+raw 27파일 기준 — 월요일 갱신 때 클론 방식 재확인 예정. 2026-11-20 skills.rest 사전 테스트로 검증한 3개 추가(v1.18): prowler·prowler-compliance(prowler-cloud/prowler, Apache-2.0, 검증 전 항목 PASS·SkillSpector 0점 — 단 skills.rest 설명과 달리 클라우드 스캔 사용법이 아닌 Prowler 개발용), nts-business-registration(NomaDamas/k-skill 개별 스킬 첫 등재, MIT, 스텁+프록시 주의, SkillSpector 38점 HIGH 2건은 스텁 구조 기인). naver-shopping-search는 레포에 폴더가 없어 제외. 2026-11-16 주간 갱신(v1.17): 신규 26개. mcpcheck 경유 19개 스타 수 GitHub API로 재확인 완료(xcstrings-localize 2·asc-localize-metadata 1138 채움, srt-translate 0이 실제 값). azure 3종 GitHub Copilot 호환 확정(미확정 문구 제거). swarms 라이선스 여전히 없음(제외 유지). ainiee-translate·translate-docs는 AGPL-3.0. GeekNews 11-09~15 구간은 RSS·Weekly 커버 불가로 미확인. upstar 주간 1위 레포 이름 추출 누락(미확인). GitHub Search topic:agent-skills 신규 2,004건 중 GitHub-Copilot-app 스팸 클러스터 22개 이상 오염.",
+  "notes": "2026-12-01 신규 후보 83건 스캔 완료 후 권장+선택 58건 전부 등록(v1.27, 사용자 선택 \"권장+선택 58건 전부 등록\"): 권장 20건·선택 38건. SkillSpector CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건. 주의 문구 반영(유료 API 키·curl|bash·라이선스 표기·실제 삭제 동작·부분 커버리지 등). edit-video-coleam00은 후보 파일 미등재라 GitHub API로 ★804·MIT 확인. 보류 2건(edit-video-herk 미스캔·seo-geo-agent 러시아어 전용)은 등록하지 않음. 2026-11-30 신규 후보 83건 중 1순위 6개 스캔 완료 후 등록(v1.26, 사용자 선택 \"둘 다 해줘\"): i-have-adhd·opengame· sciwrite·dashboard-design·graphify·book-to-skill. SkillSpector: i-have-adhd 0·opengame 0·sciwrite 21·dashboard-design 32·graphify 100·book-to-skill 100, HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0. 나머지 61건 스캔 재개 중. 2026-11-30 권장 5건 등록(v1.25, 사용자 선택 '권장 5건만 등록'): fast-anything(★1,889)·openmotion(★15,322)·launch-review(★10,069)·hf-mem(★11,383)·claude-trading-skills(컬렉션 74개, ★7,790). 11-23 게이트 통과 + 11-30 SkillSpector 스캔 실제 리스크 0건(fast-anything 0점·launch-review 13점·hf-mem 6점·openmotion 40점·claude-trading 최대 100점이나 전부 과탐/본질 기능). 주의 문구 반영(openmotion 원격 클라우드 MCP 연결·claude-trading 벤더 API 키·미국 시장 중심·launch-review 플러그인 설정 필요). 스캔 백로그는 109건에서 5건 해소. 2026-11-30 주간 갱신(v1.24): 신규 등록 0건 — SkillSpector 스캔이 실행 위험 검사로 보류 중이고 사용자 확인이 없어 게이트 통과 후보를 전부 이월(이전 26건 + 이번 주 신규 83건 = 스캔 대기 109건). 스타 수만 갱신(주요 소스 15개 레포, 약 90개 항목 — anthropics/skills ★202,330, obra/superpowers ★329,878 등). swarms는 README에 MIT 표기가 생겼으나 LICENSE 파일이 없어 게이트 FAIL, 제외 유지(★252). GeekNews Weekly 386호 스킬 후보 0건, 385호는 큐레이션 목록 미취득으로 다음 주 재확인. 참조 자료 +2건(references.json v1.2, 7개): openapi-directory(CC0), awesome-ai-system-prompts(MIT). 2026-11-24 9건 추가(v1.23, 사용자 선택 '9건 전부 등록'): ffmpeg-skill(★9,711, recommended)·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건(bradfrost-skills·boring-marketing-skills·graphed-marketing-skills·vane-gpt-image-skills). 11-23 게이트 통과 + SkillSpector 실제 리스크 0건(스캔·원문 확인 완료). 주의 문구 7건 항목에 반영(ffmpeg 버전 고정 설치·material-design-3-ui curl|bash·bradfrost 훅 병합·graphed CLI 로그인·클라우드 배포·boring 벤더 API 키·vane update_skills.py 재실행·boring 참조 1개 미확인). skill-finder ★1로 신뢰도 낮음 명시. ffmpeg 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 2026-11-24 k-skill 잔여 3개 추가(v1.22, 사용자 선택 \"2건 + localdata\"): korean-jangbu-for(업스트림 Apache-2.0)·popbill·localdata-business-status. 게이트 전부 주의 후 후보 가능(스텁). SkillSpector: jangbu 56·popbill 65·localdata 38, HIGH 전수 확인 결과 전부 과탐으로 실제 리스크 0. 2026-11-23 주간 갱신(v1.21): 신규 6개 — rust-anything(upstar 주간 1위, ★7,993, recommended)·tarot(중국어 전용, life 카테고리 신설)·antialgorithm·inference-optimisation·brief2mp4·unslop-ui. 발견 출처 15건 스캔 전부 완료(실제 리스크 0건) — v1.21에는 그중 6건만 등록하고 나머지 9건(ffmpeg-skill·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건)은 원문 검토 완료 상태로 다음 주 등록 검토(주의 문구 7건). 나머지 후보 26건(주요 소스 21건 + 부모 검증 5건)은 클론·스캔 과정의 실행 위험(execution-risk) 보안 검사 차단으로 스캔 미완료 — 사용자 확인 후 다음 주에 재개. ffmpeg-skill은 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 미결: swarms 라이선스 여전히 없음(제외 유지, ★250). k-skill 3종 클론 방식 재스캔 완료 — 11-20과 점수·발견 완전 동일(45/38/45, 실제 리스크 0). GeekNews Weekly 384호 확인(스킬 후보 0건), 385호는 다음 주. upstar 지난주 1위 레포는 식별 불가로 종결. System-Prompt-Library는 라이선스 미명시로 참조 자료 등록 불가. react-native-guidelines 항목 이름·경로 정정(vercel-react-native-skills). k-skill 컬렉션 135개→134개(SKILL.md 실측)·★8,490. 2026-11-20 디자인팀·어도비 계열 6개 추가(v1.20, 사용자 선택 — MCP 서버 5개는 제외): logo-design(★7,373, recommended)·after-effects(aedev)·aftereffects-cli·aftereffects-declarative·adobe-products·adobe-plugin-development. 검증 게이트 통과(4개 전 항목 PASS, 2개 이름 표기 WARN만). SkillSpector: logo-design 100·after-effects 100·adobe-plugin-development 76은 HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0, 나머지 3개 0점. after-effects(aedev)는 macOS 전용. 2026-11-20 k-skill 개별 스킬 3개 추가(v1.19, 사용자 승인): nts-tax-delinquency·biz-health-check(business)·korean-law-search(legal — 한국 법령 검색 갭 해소). 셋 다 검증 게이트 주의 후 후보 가능·SkillSpector 38점(HIGH 2건 스텁 기인, 실제 리스크 0). 스캔은 클론 실패로 API+raw 27파일 기준 — 월요일 갱신 때 클론 방식 재확인 예정. 2026-11-20 skills.rest 사전 테스트로 검증한 3개 추가(v1.18): prowler·prowler-compliance(prowler-cloud/prowler, Apache-2.0, 검증 전 항목 PASS·SkillSpector 0점 — 단 skills.rest 설명과 달리 클라우드 스캔 사용법이 아닌 Prowler 개발용), nts-business-registration(NomaDamas/k-skill 개별 스킬 첫 등재, MIT, 스텁+프록시 주의, SkillSpector 38점 HIGH 2건은 스텁 구조 기인). naver-shopping-search는 레포에 폴더가 없어 제외. 2026-11-16 주간 갱신(v1.17): 신규 26개. mcpcheck 경유 19개 스타 수 GitHub API로 재확인 완료(xcstrings-localize 2·asc-localize-metadata 1138 채움, srt-translate 0이 실제 값). azure 3종 GitHub Copilot 호환 확정(미확정 문구 제거). swarms 라이선스 여전히 없음(제외 유지). ainiee-translate·translate-docs는 AGPL-3.0. GeekNews 11-09~15 구간은 RSS·Weekly 커버 불가로 미확인. upstar 주간 1위 레포 이름 추출 누락(미확인). GitHub Search topic:agent-skills 신규 2,004건 중 GitHub-Copilot-app 스팸 클러스터 22개 이상 오염.",
   "sources": [
    "anthropics/skills (202,330 stars)",
    "obra/superpowers (329,878 stars)",
@@ -147,8 +147,8 @@
   ],
   "stars_note": "스타 수는 레포 전체 수치이며 개별 스킬 수치가 아님. 2026-11-16 GitHub API·레포 페이지 직접 확인.",
   "stars_updated": "2026-11-30",
-  "verified_date": "2026-11-30",
-  "version": "1.26"
+  "verified_date": "2026-12-01",
+  "version": "1.27"
  },
  "skills": [
   {
@@ -13447,97 +13447,101 @@
    "when_to_use": "트레이딩 전략을 개발·백테스트·검증할 때, 과적합을 피하고 견고성을 확인할 때"
   },
   {
-   "id": "i-have-adhd",
-   "name": "i-have-adhd",
    "category": "dev-method",
-   "purpose_ko": "ADHD 독자를 위해 출력을 재구성하는 스킬 — 다음 행동부터 제시하고, 다단계 작업을 번호로 매기며, 턴 간 상태를 재진술하고, 곁가지를 억제하고, 구체적인 시간 추정을 주며, 성과를 눈에 보이게 만든다. /i-have-adhd로 켜고 'stop adhd mode'로 끈다. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗함.",
-   "when_to_use": "긴 답변을 할 일 우선으로 정리해서 받고 싶을 때, 출력 형식을 ADHD 친화적으로 바꿀 때.",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
    "example": "\"/i-have-adhd\" → 이후 답변이 다음 행동 먼저, 단계 번호, 시간 추정 포함 형태로 바뀜",
+   "id": "i-have-adhd",
+   "install": "skills/i-have-adhd 폴더 복사. skills CLI로는 npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd.",
    "keywords": [
     "ADHD",
     "출력 형식",
     "생산성",
     "할 일 우선"
    ],
-   "source_repo": "ayghri/i-have-adhd",
-   "skill_md_url": "https://github.com/ayghri/i-have-adhd/blob/main/skills/i-have-adhd/SKILL.md",
-   "install": "skills/i-have-adhd 폴더 복사. skills CLI로는 npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd.",
    "license": "MIT",
+   "name": "i-have-adhd",
+   "priority": "recommended",
+   "purpose_ko": "ADHD 독자를 위해 출력을 재구성하는 스킬 — 다음 행동부터 제시하고, 다단계 작업을 번호로 매기며, 턴 간 상태를 재진술하고, 곁가지를 억제하고, 구체적인 시간 추정을 주며, 성과를 눈에 보이게 만든다. /i-have-adhd로 켜고 'stop adhd mode'로 끈다. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗함.",
+   "requires": [],
+   "skill_md_url": "https://github.com/ayghri/i-have-adhd/blob/main/skills/i-have-adhd/SKILL.md",
+   "source_repo": "ayghri/i-have-adhd",
+   "stars": 63030,
+   "when_to_use": "긴 답변을 할 일 우선으로 정리해서 받고 싶을 때, 출력 형식을 ADHD 친화적으로 바꿀 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
    "compatible": [
     "Claude Code",
     "Codex"
    ],
-   "requires": [],
-   "priority": "recommended",
-   "stars": 63030,
-   "citations": 0,
-   "citation_sources": []
-  },
-  {
-   "id": "opengame",
-   "name": "opengame",
-   "category": "game-dev",
-   "purpose_ko": "OpenGame으로 플레이 가능한 2D·3D·9:16 브라우저 게임을 만들고 리믹스·검증·플레이테스트·발행하는 스킬 — 재사용 2D 스프라이트·3D 모델 검색, Studio 에셋 미리보기, 로컬 OpenGame Studio와 stdio MCP 연결 설정을 포함한다. 레포 전체는 SKILL.md 430개의 대형 컬렉션인데 이 항목은 skills/opengame 단일 스킬만 스캔한 것이라, 컬렉션 전체 등록은 별도 결정이 필요하다. 검증 게이트 후보 가능. SkillSpector 0점 (단일 폴더 기준).",
-   "when_to_use": "브라우저 게임을 빠르게 프로토타이핑하거나 템플릿을 리믹스할 때.",
    "example": "\"이 템플릿으로 2D 점프 게임 만들어줘\" → Studio에서 생성 → 헤드리스 플레이테스트 → 커버·트레일러 캡처",
+   "id": "opengame",
+   "install": "skills/opengame 폴더 복사. skills CLI로는 npx skills add https://github.com/nexu-io/opengame --skill opengame.",
    "keywords": [
     "게임 제작",
     "브라우저 게임",
     "OpenGame",
     "프로토타이핑"
    ],
-   "source_repo": "nexu-io/opengame",
-   "skill_md_url": "https://github.com/nexu-io/opengame/blob/main/skills/opengame/SKILL.md",
-   "install": "skills/opengame 폴더 복사. skills CLI로는 npx skills add https://github.com/nexu-io/opengame --skill opengame.",
    "license": "Apache-2.0",
+   "name": "opengame",
+   "priority": "optional",
+   "purpose_ko": "OpenGame으로 플레이 가능한 2D·3D·9:16 브라우저 게임을 만들고 리믹스·검증·플레이테스트·발행하는 스킬 — 재사용 2D 스프라이트·3D 모델 검색, Studio 에셋 미리보기, 로컬 OpenGame Studio와 stdio MCP 연결 설정을 포함한다. 레포 전체는 SKILL.md 430개의 대형 컬렉션인데 이 항목은 skills/opengame 단일 스킬만 스캔한 것이라, 컬렉션 전체 등록은 별도 결정이 필요하다. 검증 게이트 후보 가능. SkillSpector 0점 (단일 폴더 기준).",
+   "requires": [
+    "로컬 OpenGame Studio + MCP 연결 (스킬이 설정 안내)"
+   ],
+   "skill_md_url": "https://github.com/nexu-io/opengame/blob/main/skills/opengame/SKILL.md",
+   "source_repo": "nexu-io/opengame",
+   "stars": 3546,
+   "when_to_use": "브라우저 게임을 빠르게 프로토타이핑하거나 템플릿을 리믹스할 때."
+  },
+  {
+   "category": "research",
+   "citation_sources": [],
+   "citations": 0,
    "compatible": [
     "Claude Code",
     "Codex"
    ],
-   "requires": [
-    "로컬 OpenGame Studio + MCP 연결 (스킬이 설정 안내)"
-   ],
-   "priority": "optional",
-   "stars": 3546,
-   "citations": 0,
-   "citation_sources": []
-  },
-  {
-   "id": "sciwrite",
-   "name": "sciwrite",
-   "category": "research",
-   "purpose_ko": "과학·공학 연구 글쓰기를 리뷰·편집하는 스킬 — 저널·학회 논문, 학위논문 챕터, 초록의 군더더기를 걷어내고, 문장·문단 구조를 고치며, 용어·약어·숫자 일관성을 점검한다. 라이선스가 CC-BY라 출처 표기가 필요하다. 검증 게이트 후보 가능. SkillSpector 21점, HIGH 1건은 범위 안내 문구 오인으로 실제 리스크 0건.",
-   "when_to_use": "논문·초록 원고를 다듬거나 일관성을 점검할 때 (연구).",
    "example": "\"이 초록 다듬어줘\" → 핵심 결과 문장 명확화 → 구조·용어 일관성 점검",
+   "id": "sciwrite",
+   "install": "skills/sciwrite 폴더 복사. skills CLI로는 npx skills add https://github.com/labarba/sciwrite --skill sciwrite.",
    "keywords": [
     "논문",
     "글쓰기 리뷰",
     "초록",
     "연구"
    ],
-   "source_repo": "labarba/sciwrite",
-   "skill_md_url": "https://github.com/labarba/sciwrite/blob/main/skills/sciwrite/SKILL.md",
-   "install": "skills/sciwrite 폴더 복사. skills CLI로는 npx skills add https://github.com/labarba/sciwrite --skill sciwrite.",
    "license": "CC-BY-4.0",
+   "name": "sciwrite",
+   "priority": "recommended",
+   "purpose_ko": "과학·공학 연구 글쓰기를 리뷰·편집하는 스킬 — 저널·학회 논문, 학위논문 챕터, 초록의 군더더기를 걷어내고, 문장·문단 구조를 고치며, 용어·약어·숫자 일관성을 점검한다. 라이선스가 CC-BY라 출처 표기가 필요하다. 검증 게이트 후보 가능. SkillSpector 21점, HIGH 1건은 범위 안내 문구 오인으로 실제 리스크 0건.",
+   "requires": [
+    "CC-BY 라이선스 — 사용 시 출처 표기"
+   ],
+   "skill_md_url": "https://github.com/labarba/sciwrite/blob/main/skills/sciwrite/SKILL.md",
+   "source_repo": "labarba/sciwrite",
+   "stars": 1169,
+   "when_to_use": "논문·초록 원고를 다듬거나 일관성을 점검할 때 (연구)."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
    "compatible": [
     "Claude Code",
     "Codex"
    ],
-   "requires": [
-    "CC-BY 라이선스 — 사용 시 출처 표기"
-   ],
-   "priority": "recommended",
-   "stars": 1169,
-   "citations": 0,
-   "citation_sources": []
-  },
-  {
-   "id": "dashboard-design",
-   "name": "dashboard-design",
-   "category": "ui-design",
-   "purpose_ko": "깔끔하고 정직한 대시보드 UI를 설계하는 스킬 — KPI 카드, 차트, 히트맵, 퍼널, 코호트 그리드, 업타임 바, 리더보드, 날짜 범위 선택, 필터, 빈 상태·로딩 상태, 10개 플레이북(SaaS 매출·제품·이커머스·광고·AI 사용량·운영·지원·금융·학교)과 8개 레이아웃, 스크린샷 QA까지 다룬다. 참조 12개 패키지. 검증 게이트 후보 가능. SkillSpector 32점, HIGH 1건은 부분 분석 한계 오인으로 실제 리스크 0건.",
-   "when_to_use": "분석·매출·운영 대시보드나 데이터 중심 화면을 만들거나 리디자인·비평할 때 (디자인팀·개발팀).",
    "example": "\"SaaS 매출 대시보드 설계해줘\" → 플레이북 선택 → KPI·차트 레이아웃 제안 → 스크린샷 QA",
+   "id": "dashboard-design",
+   "install": "skills/dashboard-design 폴더를 references 포함 패키지째 복사. skills CLI로는 npx skills add https://github.com/abdiraimov-otabek/dashboard-design-skill --skill dashboard-design.",
    "keywords": [
     "대시보드",
     "UI 디자인",
@@ -13545,80 +13549,1769 @@
     "차트",
     "디자인팀"
    ],
-   "source_repo": "abdiraimov-otabek/dashboard-design-skill",
-   "skill_md_url": "https://github.com/abdiraimov-otabek/dashboard-design-skill/blob/main/skills/dashboard-design/SKILL.md",
-   "install": "skills/dashboard-design 폴더를 references 포함 패키지째 복사. skills CLI로는 npx skills add https://github.com/abdiraimov-otabek/dashboard-design-skill --skill dashboard-design.",
    "license": "MIT",
+   "name": "dashboard-design",
+   "priority": "recommended",
+   "purpose_ko": "깔끔하고 정직한 대시보드 UI를 설계하는 스킬 — KPI 카드, 차트, 히트맵, 퍼널, 코호트 그리드, 업타임 바, 리더보드, 날짜 범위 선택, 필터, 빈 상태·로딩 상태, 10개 플레이북(SaaS 매출·제품·이커머스·광고·AI 사용량·운영·지원·금융·학교)과 8개 레이아웃, 스크린샷 QA까지 다룬다. 참조 12개 패키지. 검증 게이트 후보 가능. SkillSpector 32점, HIGH 1건은 부분 분석 한계 오인으로 실제 리스크 0건.",
+   "requires": [
+    "references 포함 패키지 구조 그대로 복사"
+   ],
+   "skill_md_url": "https://github.com/abdiraimov-otabek/dashboard-design-skill/blob/main/skills/dashboard-design/SKILL.md",
+   "source_repo": "abdiraimov-otabek/dashboard-design-skill",
+   "stars": 1231,
+   "when_to_use": "분석·매출·운영 대시보드나 데이터 중심 화면을 만들거나 리디자인·비평할 때 (디자인팀·개발팀)."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
    "compatible": [
     "Claude Code",
     "Codex"
    ],
-   "requires": [
-    "references 포함 패키지 구조 그대로 복사"
-   ],
-   "priority": "recommended",
-   "stars": 1231,
-   "citations": 0,
-   "citation_sources": []
-  },
-  {
-   "id": "graphify",
-   "name": "graphify",
-   "category": "dev-method",
-   "purpose_ko": "코드베이스·아키텍처·파일 관계·프로젝트 내용에 대한 질문을 지식 그래프로 답하는 스킬 — 코드·문서·논문·이미지·영상을 지속 가능한 지식 그래프로 바꾸고 god 노드·커뮤니티 탐지·query/path/explain 도구를 제공한다. graphify-out/ 출력 폴더를 만들고 자기 임시 파일을 정리한다. SKILL.md가 50KB로 크고 스캔 커버리지는 88.9%다. 검증 게이트 후보 가능. SkillSpector 100점이었으나 HIGH 7건 전수 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건. 제외된 graphify-labs/graphify와 별개 레포다.",
-   "when_to_use": "대규모 코드베이스 구조를 파악하거나 프로젝트 문서 간 관계를 탐색할 때.",
    "example": "\"이 레포 아키텍처 설명해줘\" → 지식 그래프 생성 → god 노드·커뮤니티 중심 설명",
+   "id": "graphify",
+   "install": "skills/graphify 폴더 복사. skills CLI로는 npx skills add https://github.com/safishamsi/graphify --skill graphify.",
    "keywords": [
     "지식 그래프",
     "코드베이스",
     "아키텍처",
     "GraphRAG"
    ],
-   "source_repo": "safishamsi/graphify",
-   "skill_md_url": "https://github.com/safishamsi/graphify/blob/main/skills/graphify/SKILL.md",
-   "install": "skills/graphify 폴더 복사. skills CLI로는 npx skills add https://github.com/safishamsi/graphify --skill graphify.",
    "license": "Apache-2.0",
+   "name": "graphify",
+   "priority": "recommended",
+   "purpose_ko": "코드베이스·아키텍처·파일 관계·프로젝트 내용에 대한 질문을 지식 그래프로 답하는 스킬 — 코드·문서·논문·이미지·영상을 지속 가능한 지식 그래프로 바꾸고 god 노드·커뮤니티 탐지·query/path/explain 도구를 제공한다. graphify-out/ 출력 폴더를 만들고 자기 임시 파일을 정리한다. SKILL.md가 50KB로 크고 스캔 커버리지는 88.9%다. 검증 게이트 후보 가능. SkillSpector 100점이었으나 HIGH 7건 전수 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건. 제외된 graphify-labs/graphify와 별개 레포다.",
+   "requires": [
+    "graphify-out/ 출력 폴더 생성됨"
+   ],
+   "skill_md_url": "https://github.com/safishamsi/graphify/blob/main/skills/graphify/SKILL.md",
+   "source_repo": "safishamsi/graphify",
+   "stars": 154999,
+   "when_to_use": "대규모 코드베이스 구조를 파악하거나 프로젝트 문서 간 관계를 탐색할 때."
+  },
+  {
+   "category": "automation-meta",
+   "citation_sources": [],
+   "citations": 0,
    "compatible": [
     "Claude Code",
     "Codex"
    ],
-   "requires": [
-    "graphify-out/ 출력 폴더 생성됨"
-   ],
-   "priority": "recommended",
-   "stars": 154999,
-   "citations": 0,
-   "citation_sources": []
-  },
-  {
-   "id": "book-to-skill",
-   "name": "book-to-skill",
-   "category": "automation-meta",
-   "purpose_ko": "책·문서를 스킬로 변환하는 메타 스킬 — 로컬 책 파일(PDF/EPUB/DOCX 등)을 파싱하는 Python 패키지를 포함한다. 선택적 원격 MCP 검색 모드를 쓰면 libgen-mcp 설치와 호스트 MCP 설정 병합이 동반되며 사용자 동의가 전제라고 명시돼 있다. 스킬을 생성·설치하는 메타 스킬이라 생성물 확인이 필요하다. 패키지 구조, 참조 2개 실재. 검증 게이트 후보 가능. SkillSpector 100점이었으나 HIGH 52건 전수 확인 결과 대부분 tests/ 인젝션 시뮬레이션 픽스처·테스트 셋업이고 나머지도 과탐·설계상 패턴으로 실제 리스크 0건.",
-   "when_to_use": "책이나 긴 문서를 에이전트 스킬로 변환하고 싶을 때.",
    "example": "\"이 PDF를 스킬로 만들어줘\" → 문서 파싱 → SKILL.md 초안 생성 → 생성물 확인",
+   "id": "book-to-skill",
+   "install": "레포 루트 SKILL.md와 패키지를 통째로 복사. skills CLI로는 npx skills add https://github.com/virgiliojr94/book-to-skill --skill book-to-skill.",
    "keywords": [
     "책 변환",
     "스킬 생성",
     "메타 스킬",
     "문서"
    ],
-   "source_repo": "virgiliojr94/book-to-skill",
-   "skill_md_url": "https://github.com/virgiliojr94/book-to-skill/blob/main/SKILL.md",
-   "install": "레포 루트 SKILL.md와 패키지를 통째로 복사. skills CLI로는 npx skills add https://github.com/virgiliojr94/book-to-skill --skill book-to-skill.",
    "license": "MIT",
-   "compatible": [
-    "Claude Code",
-    "Codex"
-   ],
+   "name": "book-to-skill",
+   "priority": "recommended",
+   "purpose_ko": "책·문서를 스킬로 변환하는 메타 스킬 — 로컬 책 파일(PDF/EPUB/DOCX 등)을 파싱하는 Python 패키지를 포함한다. 선택적 원격 MCP 검색 모드를 쓰면 libgen-mcp 설치와 호스트 MCP 설정 병합이 동반되며 사용자 동의가 전제라고 명시돼 있다. 스킬을 생성·설치하는 메타 스킬이라 생성물 확인이 필요하다. 패키지 구조, 참조 2개 실재. 검증 게이트 후보 가능. SkillSpector 100점이었으나 HIGH 52건 전수 확인 결과 대부분 tests/ 인젝션 시뮬레이션 픽스처·테스트 셋업이고 나머지도 과탐·설계상 패턴으로 실제 리스크 0건.",
    "requires": [
     "Python 환경 (책 파일 파싱용)",
     "원격 MCP 검색 모드 사용 시 libgen-mcp 설치 + MCP 설정 병합 (선택)"
    ],
-   "priority": "recommended",
+   "skill_md_url": "https://github.com/virgiliojr94/book-to-skill/blob/main/SKILL.md",
+   "source_repo": "virgiliojr94/book-to-skill",
    "stars": 39303,
+   "when_to_use": "책이나 긴 문서를 에이전트 스킬로 변환하고 싶을 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
    "citations": 0,
-   "citation_sources": []
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 기능 서브에이전트로 나눠서 구현해줘\" → 작업 분해 → 서브에이전트 실행 → 결과 통합",
+   "id": "100x",
+   "install": "skills/100x 폴더 복사. skills CLI로는 npx skills add https://github.com/DeadInternetStudios/100x-engineer-skill --skill 100x.",
+   "keywords": [
+    "오케스트레이션",
+    "서브에이전트",
+    "개발 워크플로",
+    "100x"
+   ],
+   "license": "MIT",
+   "name": "100x",
+   "priority": "optional",
+   "purpose_ko": "upstar 1위 13개 스킬 컬렉션의 본 스킬. claude -p로 서브에이전트를 띄우는 오케스트레이션형 개발 워크플로다. 하위 12개는 전부 0~7점으로 깨끗했다. 검증 게이트 주의 후 후보 가능. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "claude CLI (claude -p 서브에이전트 실행)",
+    "scripts/install.sh 참조 게이트 미확인 — 패키지 구조 확인 필요"
+   ],
+   "skill_md_url": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/main/skills/100x/SKILL.md",
+   "source_repo": "DeadInternetStudios/100x-engineer-skill",
+   "stars": 2307,
+   "when_to_use": "개발 작업을 서브에이전트로 나눠 병렬·단계 실행하고 싶을 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"papercraft로 게임 프로토타입 만들어줘\" → 스킬 워크플로 실행",
+   "id": "papercraft",
+   "install": "skills/papercraft 폴더를 references 포함 패키지째 복사. skills CLI로는 npx skills add https://github.com/xikhar/papercraft --skill papercraft.",
+   "keywords": [
+    "게임 개발",
+    "papercraft",
+    "upstar"
+   ],
+   "license": "MIT",
+   "name": "papercraft",
+   "priority": "recommended",
+   "purpose_ko": "upstar 2위 게임 개발 스킬. assets/ 하위 참조 6개가 게이트 미확인이라 패키지째 복사가 필요하다. 검증 게이트 주의 후 후보 가능. SkillSpector 78점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "assets/ 포함 패키지 구조 그대로 복사 (참조 6개 게이트 미확인)",
+    "스캔 커버리지 69.2% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/xikhar/papercraft/blob/main/skills/papercraft/SKILL.md",
+   "source_repo": "xikhar/papercraft",
+   "stars": 1728,
+   "when_to_use": "게임 개발 작업에서 papercraft 워크플로를 쓰고 싶을 때."
+  },
+  {
+   "category": "research",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 초록을 베스트페이퍼 스타일로 다듬어줘\" → 구조 점검 → 문장 개선 제안",
+   "id": "bestpaper-writing",
+   "install": "skills/bestpaper-writing 폴더 복사. skills CLI로는 npx skills add https://github.com/gulucaptain/Best-Paper-Writing-Skill --skill bestpaper-writing.",
+   "keywords": [
+    "논문 작성",
+    "연구",
+    "글쓰기",
+    "CC-BY"
+   ],
+   "license": "CC-BY-4.0",
+   "name": "bestpaper-writing",
+   "priority": "recommended",
+   "purpose_ko": "upstar 10위 논문 작성 스킬. 라이선스가 CC BY 4.0이라 출처 표기가 필요하고, 참조 3개가 게이트 미확인이다. 검증 게이트 주의 후 후보 가능. SkillSpector 85점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "CC-BY 4.0 라이선스 — 사용 시 출처 표기",
+    "참조 3개 게이트 미확인 — 패키지 구조 확인 필요"
+   ],
+   "skill_md_url": "https://github.com/gulucaptain/Best-Paper-Writing-Skill/blob/main/skills/bestpaper-writing/SKILL.md",
+   "source_repo": "gulucaptain/Best-Paper-Writing-Skill",
+   "stars": 1134,
+   "when_to_use": "연구 논문 원고를 작성·다듬을 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"PDD 방식으로 이 기능 구현해줘\" → 프롬프트 설계 → 구현 → 검증",
+   "id": "pdd",
+   "install": "skills/pdd 폴더 복사. skills CLI로는 npx skills add https://github.com/promptdriven/pdd --skill pdd.",
+   "keywords": [
+    "PDD",
+    "프롬프트 주도 개발",
+    "개발 방법론"
+   ],
+   "license": "MIT",
+   "name": "pdd",
+   "priority": "recommended",
+   "purpose_ko": "Prompt Driven Development(PDD) 방법론 스킬 — 프롬프트 중심 개발 워크플로를 적용한다. 검증 게이트 후보 가능. SkillSpector 21점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [],
+   "skill_md_url": "https://github.com/promptdriven/pdd/blob/main/skills/pdd/SKILL.md",
+   "source_repo": "promptdriven/pdd",
+   "stars": 1122,
+   "when_to_use": "프롬프트 주도 개발 방식으로 기능을 구현할 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 제품 1분 설명 영상 만들어줘\" → 스크립트 → 장면 구성 → 영상 생성",
+   "id": "video-explainer",
+   "install": "skills/video-explainer 폴더 복사. skills CLI로는 npx skills add https://github.com/petergyang/video-explainer --skill video-explainer.",
+   "keywords": [
+    "설명 영상",
+    "숏폼",
+    "영상 제작"
+   ],
+   "license": "MIT",
+   "name": "video-explainer",
+   "priority": "recommended",
+   "purpose_ko": "upstar 3위. 1분 설명 영상을 만드는 스킬. 검증 게이트 후보 가능. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "스캔 커버리지 88.5% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/petergyang/video-explainer/blob/main/skills/video-explainer/SKILL.md",
+   "source_repo": "petergyang/video-explainer",
+   "stars": 698,
+   "when_to_use": "짧은 설명·소개 영상을 만들 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 제품 3D 도면형 설명 페이지 만들어줘\" → three.js 장면 구성 → 설명 페이지 생성",
+   "id": "inkworks",
+   "install": "skills/inkworks 폴더를 references 포함 패키지째 복사. skills CLI로는 npx skills add https://github.com/Moh4696/inkworks-skill --skill inkworks.",
+   "keywords": [
+    "3D",
+    "three.js",
+    "설명 페이지",
+    "UI"
+   ],
+   "license": "MIT",
+   "name": "inkworks",
+   "priority": "recommended",
+   "purpose_ko": "upstar 4위 + GitHub Search 발견. 3D 도면형 설명 페이지를 만드는 스킬로, three.js vendored를 포함한 패키지다. 검증 게이트 후보 가능. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "three.js vendored 포함 패키지째 복사",
+    "스캔 커버리지 72.0% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/Moh4696/inkworks-skill/blob/main/skills/inkworks/SKILL.md",
+   "source_repo": "Moh4696/inkworks-skill",
+   "stars": 642,
+   "when_to_use": "3D 도면 스타일의 인터랙티브 설명 페이지를 만들 때."
+  },
+  {
+   "category": "research",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 주제 최신 논문 찾아줘\" → 검색 → 다운로드 → 요약",
+   "id": "paper-search",
+   "install": "skills/paper-search 폴더 복사. skills CLI로는 npx skills add https://github.com/dr-dumpling/PaperSearch --skill paper-search.",
+   "keywords": [
+    "논문 검색",
+    "연구",
+    "AGPL"
+   ],
+   "license": "AGPL-3.0",
+   "name": "paper-search",
+   "priority": "optional",
+   "purpose_ko": "논문 검색 스킬. 라이선스가 AGPL-3.0이라 명시가 필요하고, 브라우저 다운로드 자동화를 포함한다. 검증 게이트 후보 가능. SkillSpector 59점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "AGPL-3.0 라이선스 — 배포·수정 시 조건 확인",
+    "브라우저 다운로드 자동화 포함"
+   ],
+   "skill_md_url": "https://github.com/dr-dumpling/PaperSearch/blob/main/skills/paper-search/SKILL.md",
+   "source_repo": "dr-dumpling/PaperSearch",
+   "stars": 411,
+   "when_to_use": "연구 논문을 검색·수집할 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"ds-mode로 이 작업 해줘\" → DeepSeek 모드 워크플로 실행",
+   "id": "deepseek-stack",
+   "install": "skills/ds-mode 폴더 복사. skills CLI로는 npx skills add https://github.com/aicodeking/deepseek-stack --skill deepseek-stack.",
+   "keywords": [
+    "DeepSeek",
+    "개발 스택",
+    "컬렉션"
+   ],
+   "license": "MIT",
+   "name": "deepseek-stack",
+   "priority": "optional",
+   "purpose_ko": "AICodeKing의 29개 스킬 컬렉션 중 대표 ds-mode만 검증한 항목. 컬렉션 전체가 아니라 대표 1개만 스캔됐으므로 나머지는 미검증이다. 검증 게이트 후보 가능. SkillSpector 7점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "29개 컬렉션 중 대표 ds-mode만 검증 — 나머지 미검증"
+   ],
+   "skill_md_url": "https://github.com/aicodeking/deepseek-stack/blob/main/skills/ds-mode/SKILL.md",
+   "source_repo": "aicodeking/deepseek-stack",
+   "stars": 366,
+   "when_to_use": "DeepSeek 스택 기반 개발 워크플로를 쓸 때."
+  },
+  {
+   "category": "presentation",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"Apple 스타일 슬라이드 만들어줘\" → 레이아웃·타이포 적용 → 슬라이드 생성",
+   "id": "yu-apple",
+   "install": "레포 루트 SKILL.md와 패키지를 통째로 복사. skills CLI로는 npx skills add https://github.com/ttyineworld/yu-apple --skill yu-apple.",
+   "keywords": [
+    "슬라이드",
+    "프레젠테이션",
+    "Apple 스타일"
+   ],
+   "license": "MIT",
+   "name": "yu-apple",
+   "priority": "recommended",
+   "purpose_ko": "upstar 8위. Apple 스타일 슬라이드를 만드는 스킬로, 참조 7개가 전부 실재하는 패키지 구조다. 검증 게이트 후보 가능. SkillSpector 51점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "참조 7개 포함 패키지 구조 그대로 복사"
+   ],
+   "skill_md_url": "https://github.com/ttyineworld/yu-apple/blob/main/SKILL.md",
+   "source_repo": "ttyineworld/yu-apple",
+   "stars": 347,
+   "when_to_use": "Apple 키노트 스타일의 프레젠테이션 슬라이드를 만들 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 장면 모션 연출해줘\" → 모션 디렉션 제안 → 적용",
+   "id": "motion-director",
+   "install": "skills/motion-director 폴더 복사. skills CLI로는 npx skills add https://github.com/frankxai/awesome-motion-design-agent-skills --skill motion-director.",
+   "keywords": [
+    "모션 디자인",
+    "애니메이션",
+    "연출"
+   ],
+   "license": "CC0-1.0",
+   "name": "motion-director",
+   "priority": "recommended",
+   "purpose_ko": "모션 디자인 5개 컬렉션의 대표 스킬만 검증한 항목. 나머지 4개는 미검증. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "5개 컬렉션 중 대표 스킬만 검증 — 나머지 미검증"
+   ],
+   "skill_md_url": "https://github.com/frankxai/awesome-motion-design-agent-skills/blob/main/skills/motion-director/SKILL.md",
+   "source_repo": "frankxai/awesome-motion-design-agent-skills",
+   "stars": 313,
+   "when_to_use": "모션 디자인·애니메이션 연출 방향을 잡을 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 화면 UI 설계해줘\" → 디자인 제안 → UX Pilot 캔버스 연동",
+   "id": "ui-design",
+   "install": "skills/ui-design 폴더 복사. skills CLI로는 npx skills add https://github.com/uxpilot-ai/frontend-design-skill --skill ui-design.",
+   "keywords": [
+    "UI 디자인",
+    "UX Pilot",
+    "캔버스"
+   ],
+   "license": "Apache-2.0",
+   "name": "ui-design",
+   "priority": "recommended",
+   "purpose_ko": "skills.sh 트렌딩 1위 + GitHub Search 발견. UX Pilot 캔버스와 연동되는 UI 디자인 스킬이다. 검증 게이트 후보 가능. SkillSpector 6점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "UX Pilot 캔버스 연동 (외부 서비스)"
+   ],
+   "skill_md_url": "https://github.com/uxpilot-ai/frontend-design-skill/blob/main/skills/ui-design/SKILL.md",
+   "source_repo": "uxpilot-ai/frontend-design-skill",
+   "stars": 196,
+   "when_to_use": "UI 디자인을 설계하고 UX Pilot 캔버스에서 이어서 작업할 때."
+  },
+  {
+   "category": "automation-meta",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 SKILL.md 검증해줘\" → 구조 검사 → 문제 수정 제안",
+   "id": "skillland-validate",
+   "install": "skills/skillland-validate 폴더 복사. skills CLI로는 npx skills add https://github.com/skillland-io/skills --skill skillland-validate.",
+   "keywords": [
+    "스킬 검증",
+    "SKILL.md",
+    "메타 스킬"
+   ],
+   "license": "MIT",
+   "name": "skillland-validate",
+   "priority": "recommended",
+   "purpose_ko": "3개 컬렉션 대표 검증. SKILL.md를 검증·수정·생성하는 메타 스킬로 Node 20+가 필요하다. 검증 게이트 후보 가능. SkillSpector 29점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "Node 20+ 필요",
+    "3개 컬렉션 중 대표 스킬만 검증 — 나머지 미검증"
+   ],
+   "skill_md_url": "https://github.com/skillland-io/skills/blob/main/skills/skillland-validate/SKILL.md",
+   "source_repo": "skillland-io/skills",
+   "stars": 156,
+   "when_to_use": "SKILL.md의 유효성을 검증하거나 새로 만들 때."
+  },
+  {
+   "category": "ai-ml",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"MuJoCo 플레이그라운드 열어줘\" → 시뮬레이션 환경 구성",
+   "id": "mujoco-playground",
+   "install": "skills/mujoco-playground 폴더 복사. skills CLI로는 npx skills add https://github.com/eust-w/open-robotics-plugin --skill mujoco-playground.",
+   "keywords": [
+    "MuJoCo",
+    "로보틱스",
+    "시뮬레이션"
+   ],
+   "license": "Apache-2.0",
+   "name": "mujoco-playground",
+   "priority": "optional",
+   "purpose_ko": "19개 로보틱스 컬렉션 중 MuJoCo 플레이그라운드 대표 스킬만 검증한 항목. 나머지 18개는 미검증. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "19개 로보틱스 컬렉션 중 대표 스킬만 검증 — 나머지 미검증"
+   ],
+   "skill_md_url": "https://github.com/eust-w/open-robotics-plugin/blob/main/skills/mujoco-playground/SKILL.md",
+   "source_repo": "eust-w/open-robotics-plugin",
+   "stars": 155,
+   "when_to_use": "MuJoCo 시뮬레이션 환경을 다룰 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"영상 제작 워크플로 실행해줘\" → 설정 파일 생성 → 원격 MCP 연결 → 제작",
+   "id": "guizang-magi2-skill",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/op7418/guizang-magi2-skill --skill guizang-magi2-skill.",
+   "keywords": [
+    "영상 제작",
+    "중국어",
+    "MCP",
+    "AGPL"
+   ],
+   "license": "AGPL-3.0",
+   "name": "guizang-magi2-skill",
+   "priority": "optional",
+   "purpose_ko": "중국어 전용 스킬. AGPL-3.0 라이선스이며, 에이전트 설정 폴더에 파일을 만들고 원격 MCP(mcp.liblib.tv)에 연결한다. 검증 게이트 후보 가능. SkillSpector 84점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "중국어 전용",
+    "AGPL-3.0 라이선스 — 배포·수정 시 조건 확인",
+    "에이전트 설정 폴더에 파일 생성",
+    "원격 MCP(mcp.liblib.tv) 연결"
+   ],
+   "skill_md_url": "https://github.com/op7418/guizang-magi2-skill/blob/main/SKILL.md",
+   "source_repo": "op7418/guizang-magi2-skill",
+   "stars": 94,
+   "when_to_use": "중국어 맥락의 영상 제작 워크플로가 필요할 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"paper-vinyl 스타일 영상 만들어줘\" → 연출 적용 → 영상 생성",
+   "id": "paper-vinyl",
+   "install": "skills/paper-vinyl 폴더 복사. skills CLI로는 npx skills add https://github.com/Rain-dust/paper-vinyl --skill paper-vinyl.",
+   "keywords": [
+    "영상",
+    "중국어",
+    "연출"
+   ],
+   "license": "MIT",
+   "name": "paper-vinyl",
+   "priority": "optional",
+   "purpose_ko": "중국어 맥락의 영상 스킬. 검증 게이트 후보 가능. SkillSpector 53점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "중국어 맥락"
+   ],
+   "skill_md_url": "https://github.com/Rain-dust/paper-vinyl/blob/main/skills/paper-vinyl/SKILL.md",
+   "source_repo": "Rain-dust/paper-vinyl",
+   "stars": 70,
+   "when_to_use": "중국어 맥락의 영상 연출이 필요할 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"Remotion 컴포넌트로 영상 만들어줘\" → 컴포넌트 다운로드 → Studio 실행 → 렌더링",
+   "id": "orencut",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/OrenFang/orencut --skill orencut.",
+   "keywords": [
+    "Remotion",
+    "영상 제작",
+    "중국어"
+   ],
+   "license": "MIT",
+   "name": "orencut",
+   "priority": "optional",
+   "purpose_ko": "중국어 전용. Remotion 컴포넌트를 컴포넌트 ZIP 다운로드 + 브라우저 Studio 실행 흐름으로 쓰는 스킬이며 vendored minified JS를 포함한다. 검증 게이트 후보 가능. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "중국어 전용",
+    "컴포넌트 ZIP 다운로드 + 브라우저 Studio 실행",
+    "vendored minified JS 포함",
+    "스캔 커버리지 71.9% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/OrenFang/orencut/blob/main/SKILL.md",
+   "source_repo": "OrenFang/orencut",
+   "stars": 60,
+   "when_to_use": "Remotion으로 영상을 제작할 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 UI로 런칭 영상 만들어줘\" → 퍼스펙티브 샷 구성 → 영상 생성",
+   "id": "ui-perspective-shots",
+   "install": "skills/ui-perspective-shots 폴더 복사. skills CLI로는 npx skills add https://github.com/pritamux/ui-perspective-shots --skill ui-perspective-shots.",
+   "keywords": [
+    "런칭 영상",
+    "제품 UI",
+    "쇼츠"
+   ],
+   "license": "MIT",
+   "name": "ui-perspective-shots",
+   "priority": "optional",
+   "purpose_ko": "제품 UI 런칭 영상을 만드는 스킬. 스캔 커버리지가 55.6%로 부분적이라 미검사 영역이 있다. 검증 게이트 후보 가능. SkillSpector 52점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "스캔 커버리지 55.6% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/pritamux/ui-perspective-shots/blob/main/skills/ui-perspective-shots/SKILL.md",
+   "source_repo": "pritamux/ui-perspective-shots",
+   "stars": 48,
+   "when_to_use": "제품 UI 런칭·소개 영상을 만들 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 시스템 LLD 설계해줘\" → 클래스·인터페이스 설계 → 다이어그램",
+   "id": "lld",
+   "install": "skills/lld 폴더 복사. skills CLI로는 npx skills add https://github.com/aryabharat/lld-skill --skill lld.",
+   "keywords": [
+    "LLD",
+    "저수준 설계",
+    "시스템 설계"
+   ],
+   "license": "MIT",
+   "name": "lld",
+   "priority": "recommended",
+   "purpose_ko": "5개 컬렉션 대표 검증. 저수준 설계(Low-Level Design)를 다루는 스킬이다. 나머지 4개는 미검증. 검증 게이트 후보 가능. SkillSpector 47점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "5개 컬렉션 중 대표 스킬만 검증 — 나머지 미검증"
+   ],
+   "skill_md_url": "https://github.com/aryabharat/lld-skill/blob/main/skills/lld/SKILL.md",
+   "source_repo": "aryabharat/lld-skill",
+   "stars": 47,
+   "when_to_use": "시스템의 저수준 설계(클래스·인터페이스 수준)를 할 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"UI 디자인 스타일 골라줘\" → 핸드북 기준 비교 → 스타일 제안",
+   "id": "ui-design-handbook",
+   "install": "skills/ui-design-handbook 폴더 복사. skills CLI로는 npx skills add https://github.com/Spikesix/32-ui-design-styles --skill ui-design-handbook.",
+   "keywords": [
+    "UI 디자인",
+    "스타일",
+    "핸드북"
+   ],
+   "license": "Free Use No Resale 1.0",
+   "name": "ui-design-handbook",
+   "priority": "optional",
+   "purpose_ko": "UI 디자인 스타일 핸드북 스킬. 커스텀 라이선스(Free Use No Resale 1.0, 재배포 금지)라 명시가 필요하다. 검증 게이트 후보 가능. SkillSpector 99점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "Free Use No Resale 1.0 커스텀 라이선스 — 재배포 금지",
+    "스캔 커버리지 61.6% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/Spikesix/32-ui-design-styles/blob/main/skills/ui-design-handbook/SKILL.md",
+   "source_repo": "Spikesix/32-ui-design-styles",
+   "stars": 45,
+   "when_to_use": "UI 디자인 스타일을 고르거나 핸드북 기준으로 설계할 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"UI 만들어줘\" → Pexels 이미지 수집 → UI 구성",
+   "id": "chicote",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/matheusmongarde/chicote --skill chicote.",
+   "keywords": [
+    "UI",
+    "포르투갈어",
+    "Pexels"
+   ],
+   "license": "MIT",
+   "name": "chicote",
+   "priority": "optional",
+   "purpose_ko": "포르투갈어 전용 UI 스킬. Pexels 스크립트를 포함한다. 검증 게이트 후보 가능. SkillSpector 81점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "포르투갈어 전용",
+    "Pexels 스크립트 포함"
+   ],
+   "skill_md_url": "https://github.com/matheusmongarde/chicote/blob/main/SKILL.md",
+   "source_repo": "matheusmongarde/chicote",
+   "stars": 40,
+   "when_to_use": "포르투갈어 맥락의 UI 작업이 필요할 때."
+  },
+  {
+   "category": "image",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 이미지 Gemini로 편집해줘\" → API 호출 → 결과 이미지",
+   "id": "nano-banana",
+   "install": "skills/nano-banana 폴더 복사. skills CLI로는 npx skills add https://github.com/jakubcurik/nano-banana --skill nano-banana.",
+   "keywords": [
+    "Gemini",
+    "이미지 생성",
+    "이미지 편집"
+   ],
+   "license": "MIT",
+   "name": "nano-banana",
+   "priority": "recommended",
+   "purpose_ko": "Gemini 이미지 생성·편집 스킬. Gemini 이미지 생성 API(google-genai)를 써서 API 키와 비용이 전제다. 검증 게이트 후보 가능. SkillSpector 55점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "Gemini 이미지 생성 API 키 (유료 비용 전제)"
+   ],
+   "skill_md_url": "https://github.com/jakubcurik/nano-banana/blob/main/skills/nano-banana/SKILL.md",
+   "source_repo": "jakubcurik/nano-banana",
+   "stars": 39,
+   "when_to_use": "Gemini로 이미지를 생성하거나 편집할 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 워크플로 왜 느린지 봐줘\" → 병목 분석 → 속도 개선 제안",
+   "id": "actions-speedup",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/yuwen-cool/actions-speedup --skill actions-speedup.",
+   "keywords": [
+    "GitHub Actions",
+    "CI",
+    "속도 개선"
+   ],
+   "license": "MIT",
+   "name": "actions-speedup",
+   "priority": "recommended",
+   "purpose_ko": "GitHub Actions 속도 개선 스킬. 문서에 sudo rm 팁이 포함돼 있는데 CI 환경 한정 안내로만 봐야 한다. 검증 게이트 후보 가능. SkillSpector 61점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "문서의 sudo rm 팁은 CI 환경 한정 — 로컬 실행 금지"
+   ],
+   "skill_md_url": "https://github.com/yuwen-cool/actions-speedup/blob/main/SKILL.md",
+   "source_repo": "yuwen-cool/actions-speedup",
+   "stars": 33,
+   "when_to_use": "GitHub Actions 워크플로 속도를 개선할 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"쇼케이스 페이지 만들어줘\" → 헤드리스 Chrome 렌더링 → 페이지 생성",
+   "id": "oil-showcase",
+   "install": "skills/oil-showcase 폴더 복사. skills CLI로는 npx skills add https://github.com/oil-oil/oil-showcase --skill oil-showcase.",
+   "keywords": [
+    "쇼케이스",
+    "UI",
+    "중국어"
+   ],
+   "license": "MIT",
+   "name": "oil-showcase",
+   "priority": "optional",
+   "purpose_ko": "중국어 맥락의 쇼케이스 페이지 스킬. 헤드리스 Chrome 렌더링 스크립트를 포함한다. 검증 게이트 후보 가능. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "중국어 맥락",
+    "헤드리스 Chrome 렌더링 스크립트 포함"
+   ],
+   "skill_md_url": "https://github.com/oil-oil/oil-showcase/blob/main/skills/oil-showcase/SKILL.md",
+   "source_repo": "oil-oil/oil-showcase",
+   "stars": 31,
+   "when_to_use": "제품·작업물 쇼케이스 페이지를 만들 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"오래된 브랜치 정리해줘\" → 삭제 후보 목록 → 확인 후 --apply",
+   "id": "fireworks-branch-killer",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/yizhiyanhua-ai/fireworks-branch-killer --skill fireworks-branch-killer.",
+   "keywords": [
+    "Git",
+    "브랜치 정리",
+    "worktree"
+   ],
+   "license": "MIT",
+   "name": "fireworks-branch-killer",
+   "priority": "optional",
+   "purpose_ko": "Git worktree·브랜치를 정리하는 스킬. git 브랜치·worktree를 실제로 삭제하는 파괴적 정리 도구라 4-Tier 안전 정책과 Recovery Vault가 있어도 --apply 전 확인이 필수다. ~/.claude/settings.json을 읽는다. 검증 게이트 후보 가능. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "git 브랜치·worktree 실제 삭제 — --apply 전 반드시 확인",
+    "~/.claude/settings.json 읽음",
+    "스캔 커버리지 87.2% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/yizhiyanhua-ai/fireworks-branch-killer/blob/main/SKILL.md",
+   "source_repo": "yizhiyanhua-ai/fireworks-branch-killer",
+   "stars": 22,
+   "when_to_use": "쌓인 Git 브랜치·worktree를 정리할 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"whetstone으로 이 기능 구현해줘\" → Claude 감독 → GPT 실행 → 검토",
+   "id": "whetstone",
+   "install": "skills/whetstone 폴더 복사. skills CLI로는 npx skills add https://github.com/shoal-rat/whetstone --skill whetstone.",
+   "keywords": [
+    "이중 모델",
+    "감독",
+    "개발 워크플로"
+   ],
+   "license": "MIT",
+   "name": "whetstone",
+   "priority": "recommended",
+   "purpose_ko": "Claude 감독 + GPT 실행 이중 구조의 개발 스킬. 검증 게이트 후보 가능. SkillSpector 54점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "Claude 감독 + GPT 실행 이중 구조 (GPT 접근 전제)"
+   ],
+   "skill_md_url": "https://github.com/shoal-rat/whetstone/blob/main/skills/whetstone/SKILL.md",
+   "source_repo": "shoal-rat/whetstone",
+   "stars": 19,
+   "when_to_use": "Claude가 감독하고 GPT가 실행하는 이중 구조로 개발할 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 페이지 OG 이미지 만들어줘\" → 디자인 적용 → 이미지 생성",
+   "id": "og-images",
+   "install": "skills/og-images 폴더 복사. skills CLI로는 npx skills add https://github.com/abdiraimov-otabek/claude-code-og-image-skill --skill og-images.",
+   "keywords": [
+    "OG 이미지",
+    "오픈그래프",
+    "UI"
+   ],
+   "license": "MIT",
+   "name": "og-images",
+   "priority": "recommended",
+   "purpose_ko": "OG 이미지 생성 스킬. HN 4점, ★13으로 신뢰 신호가 낮다. 검증 게이트 후보 가능. SkillSpector 32점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "★13으로 신뢰 신호 낮음",
+    "스캔 커버리지 78.6% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/abdiraimov-otabek/claude-code-og-image-skill/blob/main/skills/og-images/SKILL.md",
+   "source_repo": "abdiraimov-otabek/claude-code-og-image-skill",
+   "stars": 13,
+   "when_to_use": "웹페이지용 OG(오픈그래프) 이미지를 만들 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 영상 편집해줘\" → OpenRouter 호출 → 편집 결과",
+   "id": "edit-video-coleam00",
+   "install": ".claude/skills/edit-video 폴더 복사. skills CLI로는 npx skills add https://github.com/coleam00/skills --skill edit-video-coleam00.",
+   "keywords": [
+    "영상 편집",
+    "OpenRouter",
+    "shell 스크립트"
+   ],
+   "license": "MIT",
+   "name": "edit-video-coleam00",
+   "priority": "optional",
+   "purpose_ko": "coleam00/skills 레포의 영상 편집 스킬. OpenRouter API 키(유료)가 필요하고 shell 실행 스크립트가 많아 파일명 인젝션 표면이 있으니 신뢰할 수 없는 파일명은 주의해야 한다. 후보 파일 미등재라 검증 게이트 기록은 없다. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "OpenRouter API 키 (유료)",
+    "shell 실행 스크립트 다수 — 신뢰할 수 없는 파일명 주의"
+   ],
+   "skill_md_url": "https://github.com/coleam00/skills/blob/main/.claude/skills/edit-video/SKILL.md",
+   "source_repo": "coleam00/skills",
+   "stars": 804,
+   "when_to_use": "OpenRouter 모델로 영상을 편집할 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"rea-games로 게임 만들어줘\" → 스킬 워크플로 실행",
+   "id": "rea-games",
+   "install": "skills/rea-games 폴더 복사. skills CLI로는 npx skills add https://github.com/erkamyaman/rea-games --skill rea-games.",
+   "keywords": [
+    "게임 개발",
+    "rea-games"
+   ],
+   "license": "MIT",
+   "name": "rea-games",
+   "priority": "optional",
+   "purpose_ko": "게임 개발 스킬. 참조 1개(scripts/bundle.mjs)가 게이트 미확인이다. 검증 게이트 주의 후 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "scripts/bundle.mjs 참조 게이트 미확인 — 패키지 구조 확인 필요"
+   ],
+   "skill_md_url": "https://github.com/erkamyaman/rea-games/blob/main/skills/rea-games/SKILL.md",
+   "source_repo": "erkamyaman/rea-games",
+   "stars": 531,
+   "when_to_use": "게임 개발 워크플로를 쓸 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"3D 카툰 쇼츠 만들어줘\" → 음성 생성(ElevenLabs) → Remotion 렌더링",
+   "id": "cartoon-3d-short",
+   "install": "skills/cartoon-3d-short 폴더를 references 포함 패키지째 복사. skills CLI로는 npx skills add https://github.com/fahniazz/claude-shorts-skills --skill cartoon-3d-short.",
+   "keywords": [
+    "3D 카툰",
+    "쇼츠",
+    "Remotion",
+    "ElevenLabs"
+   ],
+   "license": "MIT",
+   "name": "cartoon-3d-short",
+   "priority": "optional",
+   "purpose_ko": "upstar 5위, 4개 컬렉션 중 하나. 3D 카툰 쇼츠를 만드는 스킬로 ElevenLabs API 키(유료)가 필요하고 Remotion 렌더링 스크립트를 포함한다. 참조 5개(templates/ 하위) 게이트 미확인. 검증 게이트 주의 후 후보 가능. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "ElevenLabs API 키 (유료)",
+    "Remotion 렌더링 스크립트 포함",
+    "templates/ 참조 5개 게이트 미확인 — 패키지째 복사",
+    "스캔 커버리지 76.6% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/fahniazz/claude-shorts-skills/blob/main/skills/cartoon-3d-short/SKILL.md",
+   "source_repo": "fahniazz/claude-shorts-skills",
+   "stars": 416,
+   "when_to_use": "3D 카툰 스타일 쇼츠를 만들 때."
+  },
+  {
+   "category": "presentation",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 자료 PPTX로 만들어줘\" → 내용 구조화 → 슬라이드 생성",
+   "id": "ref-to-pptx",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/forguse/ref-to-pptx-skill --skill ref-to-pptx.",
+   "keywords": [
+    "PPTX",
+    "프레젠테이션",
+    "변환"
+   ],
+   "license": "MIT",
+   "name": "ref-to-pptx",
+   "priority": "recommended",
+   "purpose_ko": "upstar 9위. 참조 자료를 PPTX로 변환하는 스킬. frontmatter name이 폴더명과 다르다. 검증 게이트 주의 후 후보 가능. SkillSpector 71점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "frontmatter name이 폴더명과 다름 — 설치 시 확인"
+   ],
+   "skill_md_url": "https://github.com/forguse/ref-to-pptx-skill/blob/main/SKILL.md",
+   "source_repo": "forguse/ref-to-pptx-skill",
+   "stars": 329,
+   "when_to_use": "참조 자료·문서를 PPTX 프레젠테이션으로 만들 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"설정 아이콘 만들어줘\" → 스타일 적용 → 아이콘 생성",
+   "id": "generate-icons",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/sergiobanhos/generate-icons --skill generate-icons.",
+   "keywords": [
+    "아이콘",
+    "UI",
+    "생성"
+   ],
+   "license": "MIT",
+   "name": "generate-icons",
+   "priority": "recommended",
+   "purpose_ko": "아이콘 생성 스킬. 참조 2개가 게이트 미확인이다. 검증 게이트 주의 후 후보 가능. SkillSpector 21점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "참조 2개 게이트 미확인 — 패키지 구조 확인 필요"
+   ],
+   "skill_md_url": "https://github.com/sergiobanhos/generate-icons/blob/main/SKILL.md",
+   "source_repo": "sergiobanhos/generate-icons",
+   "stars": 210,
+   "when_to_use": "UI용 아이콘을 생성할 때."
+  },
+  {
+   "category": "presentation",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"슬라이드 만들어줘\" → 이미지 생성 → 슬라이드 구성",
+   "id": "oil-slide",
+   "install": "oil-slide 폴더를 references 포함 패키지째 복사. skills CLI로는 npx skills add https://github.com/oil-oil/oil-slide --skill oil-slide.",
+   "keywords": [
+    "슬라이드",
+    "프레젠테이션",
+    "중국어"
+   ],
+   "license": "MIT",
+   "name": "oil-slide",
+   "priority": "optional",
+   "purpose_ko": "중국어 맥락의 슬라이드 스킬. 로컬 파일 브리지 스크립트(25MB 상한·심링크 탈출 거부 등 샌드박스 있음)와 이미지 생성 API를 쓴다. 참조 5개(assets/ 이미지) 게이트 미확인. 검증 게이트 주의 후 후보 가능. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "중국어 맥락",
+    "로컬 파일 브리지 스크립트 포함 (샌드박스 있음)",
+    "이미지 생성 API 사용 — 키·비용 전제",
+    "assets/ 참조 5개 게이트 미확인 — 패키지째 복사",
+    "스캔 커버리지 77.3% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/oil-oil/oil-slide/blob/main/oil-slide/SKILL.md",
+   "source_repo": "oil-oil/oil-slide",
+   "stars": 122,
+   "when_to_use": "슬라이드를 만들 때 (중국어 맥락)."
+  },
+  {
+   "category": "engineering",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 부품 SolidWorks로 설계해줘\" → 모델링 워크플로 실행",
+   "id": "solidworks-mechanical",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/Haruhi764/OmniSolidWorks-Skill --skill solidworks-mechanical.",
+   "keywords": [
+    "SolidWorks",
+    "기계 설계",
+    "CAD"
+   ],
+   "license": "MIT",
+   "name": "solidworks-mechanical",
+   "priority": "optional",
+   "purpose_ko": "SolidWorks 기계 설계 스킬. frontmatter name이 폴더명과 다르다. 검증 게이트 주의 후 후보 가능. SkillSpector 65점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "SolidWorks 환경 전제",
+    "frontmatter name이 폴더명과 다름 — 설치 시 확인"
+   ],
+   "skill_md_url": "https://github.com/Haruhi764/OmniSolidWorks-Skill/blob/main/SKILL.md",
+   "source_repo": "Haruhi764/OmniSolidWorks-Skill",
+   "stars": 104,
+   "when_to_use": "SolidWorks 기계 부품·어셈블리를 설계할 때."
+  },
+  {
+   "category": "presentation",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"슬라이드 만들어줘\" → 이미지 생성 → 슬라이드 조립",
+   "id": "slide-forge",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/123zhaozheng/SlideForge --skill slide-forge.",
+   "keywords": [
+    "슬라이드",
+    "이미지 생성",
+    "프레젠테이션"
+   ],
+   "license": "MIT",
+   "name": "slide-forge",
+   "priority": "optional",
+   "purpose_ko": "슬라이드 제작 스킬. OpenAI 호환 이미지 생성 API 키가 필요하고 install 스크립트를 포함한다. frontmatter name이 폴더명과 다르다. 검증 게이트 주의 후 후보 가능. SkillSpector 100점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "OpenAI 호환 이미지 생성 API 키",
+    "install 스크립트 포함 — 실행 전 확인",
+    "frontmatter name이 폴더명과 다름 — 설치 시 확인"
+   ],
+   "skill_md_url": "https://github.com/123zhaozheng/SlideForge/blob/main/SKILL.md",
+   "source_repo": "123zhaozheng/SlideForge",
+   "stars": 69,
+   "when_to_use": "이미지가 들어간 슬라이드를 만들 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"스웜으로 이 작업 나눠 해줘\" → 모델별 분담 → 결과 통합",
+   "id": "swarm-delivery",
+   "install": "skills/swarm-delivery 폴더 복사. skills CLI로는 npx skills add https://github.com/MICAHFANG/agy-swarm-forge --skill swarm-delivery.",
+   "keywords": [
+    "스웜",
+    "다중 모델",
+    "오케스트레이션",
+    "중국어"
+   ],
+   "license": "MIT",
+   "name": "swarm-delivery",
+   "priority": "optional",
+   "purpose_ko": "5개 컬렉션 중 하나. 중국어 맥락의 다중 모델 오케스트레이션 스킬로, 참조 1개가 게이트 미확인이다. 검증 게이트 주의 후 후보 가능. SkillSpector 34점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "중국어 맥락",
+    "다중 모델 접근 전제",
+    "참조 1개 게이트 미확인 — 패키지 구조 확인 필요"
+   ],
+   "skill_md_url": "https://github.com/MICAHFANG/agy-swarm-forge/blob/main/skills/swarm-delivery/SKILL.md",
+   "source_repo": "MICAHFANG/agy-swarm-forge",
+   "stars": 45,
+   "when_to_use": "다중 모델 스웜으로 작업을 나눠 실행할 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"Ratatui로 파일 탐색기 만들어줘\" → 위젯 구성 → 앱 구현",
+   "id": "ratatui",
+   "install": "skills/ratatui 폴더 복사. skills CLI로는 npx skills add https://github.com/programmersd21/ratatui-skill --skill ratatui.",
+   "keywords": [
+    "Ratatui",
+    "터미널 UI",
+    "Rust"
+   ],
+   "license": "MIT",
+   "name": "ratatui",
+   "priority": "recommended",
+   "purpose_ko": "Ratatui 터미널 UI 개발 스킬. 참조 1개(templates/dirview/)가 게이트 미확인이다. 검증 게이트 주의 후 후보 가능. SkillSpector 56점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "templates/dirview/ 참조 게이트 미확인 — 패키지 구조 확인 필요"
+   ],
+   "skill_md_url": "https://github.com/programmersd21/ratatui-skill/blob/main/skills/ratatui/SKILL.md",
+   "source_repo": "programmersd21/ratatui-skill",
+   "stars": 20,
+   "when_to_use": "Ratatui로 터미널 UI 앱을 만들 때."
+  },
+  {
+   "category": "life",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"구직 도와줘\" → 공고 탐색 → 지원 준비",
+   "id": "job-agent",
+   "install": "skills/job-agent 폴더 복사. skills CLI로는 npx skills add https://github.com/kevin-2023-code/job-agent --skill job-agent.",
+   "keywords": [
+    "구직",
+    "취업",
+    "에이전트"
+   ],
+   "license": "MIT",
+   "name": "job-agent",
+   "priority": "optional",
+   "purpose_ko": "12개 구직 컬렉션 중 하나. 참조 1개가 게이트 미확인이다. 검증 게이트 주의 후 후보 가능. SkillSpector 10점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "참조 1개 게이트 미확인 — 패키지 구조 확인 필요"
+   ],
+   "skill_md_url": "https://github.com/kevin-2023-code/job-agent/blob/main/skills/job-agent/SKILL.md",
+   "source_repo": "kevin-2023-code/job-agent",
+   "stars": 20,
+   "when_to_use": "구직 활동을 에이전트로 보조받을 때."
+  },
+  {
+   "category": "dev-method",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"saboshi로 테스트해줘\" → 스킬 워크플로 실행",
+   "id": "saboshi",
+   "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/ibehnam/sabotest --skill saboshi.",
+   "keywords": [
+    "테스트",
+    "saboshi"
+   ],
+   "license": "MIT",
+   "name": "saboshi",
+   "priority": "optional",
+   "purpose_ko": "HN 1점, ★13으로 신뢰 신호가 낮다. frontmatter name(saboshi)이 폴더명(sabotest)과 다르다. 검증 게이트 주의 후 후보 가능. SkillSpector 23점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "★13으로 신뢰 신호 낮음",
+    "frontmatter name(saboshi)이 폴더명(sabotest)과 다름 — 설치 시 확인"
+   ],
+   "skill_md_url": "https://github.com/ibehnam/sabotest/blob/main/SKILL.md",
+   "source_repo": "ibehnam/sabotest",
+   "stars": 13,
+   "when_to_use": "saboshi 테스트 워크플로를 쓸 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"캐릭터 턴어라운드 시트 만들어줘\" → 4방향 뷰 설계 → Tripo/Meshy 입력 준비",
+   "id": "character-turnaround-sheet",
+   "install": "agent-skills/game-development/character-turnaround-sheet 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill character-turnaround-sheet.",
+   "keywords": [
+    "캐릭터",
+    "턴어라운드",
+    "3D",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "character-turnaround-sheet",
+   "priority": "optional",
+   "purpose_ko": "MengTo 캐릭터 제작 체인의 첫 단계. Tripo/Meshy/Hi3D 입력용 캐릭터 턴어라운드 시트(정면·3/4·측면·후면)를 설계하며, image-to-rigged-character·image-to-3d-character와 체인으로 이어진다. 참조 5개 전부 실재. 검증 게이트 후보 가능. SkillSpector 25점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "MengTo 캐릭터 제작 체인 중 하나 — 묶음 사용 권장",
+    "Tripo/Meshy/Hi3D 외부 도구 전제"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/character-turnaround-sheet/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "3D 캐릭터 제작용 턴어라운드 시트를 만들 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 캐릭터 리깅해줘\" → Tripo/Meshy 변환 → three.js 애니메이션",
+   "id": "image-to-rigged-character",
+   "install": "agent-skills/game-development/image-to-rigged-character 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill image-to-rigged-character.",
+   "keywords": [
+    "리깅",
+    "3D 캐릭터",
+    "three.js",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "image-to-rigged-character",
+   "priority": "optional",
+   "purpose_ko": "MengTo 캐릭터 체인. 캐릭터 시트를 텍스처·리깅·애니메이션 3D 모델(three.js idle/walk/run)로 바꾸며 Tripo/Meshy 경로·가격·Mixamo형 스켈레톤을 다룬다. 참조 8개 전부 실재. 검증 게이트 후보 가능. SkillSpector 50점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "MengTo 캐릭터 체인 — 묶음 사용 권장",
+    "Tripo/Meshy 외부 도구·비용 전제",
+    "스캔 커버리지 63.6% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-rigged-character/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "캐릭터 이미지를 리깅된 3D 캐릭터로 만들 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 이미지 3D 캐릭터로 만들어줘\" → 멀티뷰 → Tripo → 리깅",
+   "id": "image-to-3d-character",
+   "install": "agent-skills/game-development/image-to-3d-character 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill image-to-3d-character.",
+   "keywords": [
+    "3D 캐릭터",
+    "Tripo",
+    "Three.js",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "image-to-3d-character",
+   "priority": "optional",
+   "purpose_ko": "MengTo 캐릭터 체인(Tideworks 3종 중 1). 승인된 캐릭터 이미지를 멀티뷰 참조→Tripo 마스터→리깅 캐릭터(Three.js)로 변환한다. 참조 3개 전부 실재. 검증 게이트 후보 가능. SkillSpector 11점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "MengTo 캐릭터 체인 — 묶음 사용 권장",
+    "Tripo 외부 도구·비용 전제",
+    "스캔 커버리지 57.1% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-3d-character/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "승인된 캐릭터 이미지를 3D 캐릭터로 만들 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"절차적 자동차 모델 만들어줘\" → 섀시·패널·조명 구성",
+   "id": "model-procedural-3d-cars",
+   "install": "agent-skills/game-development/model-procedural-3d-cars 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill model-procedural-3d-cars.",
+   "keywords": [
+    "Three.js",
+    "절차적 모델링",
+    "자동차",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "model-procedural-3d-cars",
+   "priority": "optional",
+   "purpose_ko": "MengTo 묶음(Tideworks 3종 중 1). Three.js 절차적 자동차 모델링(섀시·패널·휠아치·조명) 스킬. 참조 3개 전부 실재. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "MengTo 묶음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/model-procedural-3d-cars/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "Three.js로 절차적 자동차 모델을 만들 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"레트로퓨처리즘 3D 월드 만들어줘\" → 도로·건축·조명 구성",
+   "id": "build-retrofuturistic-3d-worlds",
+   "install": "agent-skills/game-development/build-retrofuturistic-3d-worlds 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill build-retrofuturistic-3d-worlds.",
+   "keywords": [
+    "Three.js",
+    "3D 월드",
+    "레트로퓨처리즘",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "build-retrofuturistic-3d-worlds",
+   "priority": "optional",
+   "purpose_ko": "MengTo 묶음(Tideworks 3종 중 1). 레트로퓨처리즘 Three.js 지구(도로·건축·습식 재질·조명·게임플레이 리뷰) 구축 스킬. 참조 2개 전부 실재. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "MengTo 묶음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-retrofuturistic-3d-worlds/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "레트로퓨처리즘 스타일 3D 월드를 만들 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 영상 쇼츠로 만들어줘\" → 하이라이트 추출 → 9:16 변환 → 음성 클론 적용",
+   "id": "long-video-to-short",
+   "install": "agent-skills/video-editing/long-video-to-short 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill long-video-to-short.",
+   "keywords": [
+    "쇼츠",
+    "영상 변환",
+    "음성 클론",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "long-video-to-short",
+   "priority": "optional",
+   "purpose_ko": "MengTo 비디오 체인. 긴 영상을 60초 9:16 쇼츠로 바꾸는 스킬로, 본인 음성 클론·HeyGen Avatar 6 트윈을 전제해 개인 전용 성격이 강하다. 참조 16개 전부 실재. 검증 게이트 후보 가능. SkillSpector 58점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "본인 음성 클론·HeyGen Avatar 6 트윈 전제 — 개인 전용 성격 강함",
+    "MengTo 비디오 체인 — 묶음 사용 권장"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/long-video-to-short/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "긴 영상을 쇼츠로 변환할 때 (본인 음성 클론·아바타 전제)."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"내 방 배경 쇼츠 만들어줘\" → Blender 데모 → Seedance 온카메라",
+   "id": "room-short-9x16",
+   "install": "agent-skills/video-editing/room-short-9x16 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill room-short-9x16.",
+   "keywords": [
+    "쇼츠",
+    "3D 방",
+    "Blender",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "room-short-9x16",
+   "priority": "optional",
+   "purpose_ko": "MengTo 비디오 체인. 본인 3D 방 배경의 60초 쇼츠(Blender 데모+Seedance 2.5 온카메라)를 만드는 스킬로, 본인 방·기기 전제라 일반화 한계가 있다. 비공개 룸 모델 업로드 금지 지침이 있다. 참조 6개 전부 실재. 검증 게이트 후보 가능. SkillSpector 53점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "본인 방·기기 전제 — 일반화 한계",
+    "비공개 룸 모델 업로드 금지 지침",
+    "MengTo 비디오 체인 — 묶음 사용 권장"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/room-short-9x16/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "본인 3D 방 배경으로 쇼츠를 만들 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"랜딩페이지 튜토리얼 만들어줘\" → 설계·빌드 → 녹화 → 편집·게시",
+   "id": "landing-page-to-tutorial",
+   "install": "agent-skills/video-editing/landing-page-to-tutorial 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill landing-page-to-tutorial.",
+   "keywords": [
+    "튜토리얼",
+    "랜딩페이지",
+    "영상 제작",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "landing-page-to-tutorial",
+   "priority": "optional",
+   "purpose_ko": "MengTo 비디오 체인. 랜딩페이지 제작부터 15~25분 롱 튜토리얼까지 전 과정(설계·빌드·녹화·스크립트·필름·쇼츠·게시 체인)을 다루는 스킬. scripts/watch-codex.py가 코딩 에이전트 세션 파일을 읽는다고 SKILL.md에 명시돼 있다. 참조 8개 전부 실재. 검증 게이트 후보 가능. SkillSpector 52점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "scripts/watch-codex.py가 코딩 에이전트 세션 파일을 읽음 (SKILL.md 명시)",
+    "MengTo 비디오 체인 — 묶음 사용 권장"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/landing-page-to-tutorial/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "랜딩페이지 제작 과정을 튜토리얼 영상으로 만들 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 영상 TikTok에 예약 게시해줘\" → TikTok Studio 게시 → 상태 확인",
+   "id": "tiktok-post",
+   "install": "agent-skills/video-editing/tiktok-post 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill tiktok-post.",
+   "keywords": [
+    "TikTok",
+    "게시",
+    "예약",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "tiktok-post",
+   "priority": "optional",
+   "purpose_ko": "MengTo 비디오 체인. TikTok Studio 웹으로 영상을 게시·예약하는 스킬로, 미승인 API 앱의 'posted' 오보고를 우회한다. 단일 파일이며 short-release와 체인으로 이어진다. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "TikTok Studio 웹 접근 전제",
+    "MengTo 비디오 체인 — 묶음 사용 권장"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/tiktok-post/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "TikTok에 영상을 게시·예약할 때."
+  },
+  {
+   "category": "video-audio",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"쇼츠 릴리스해줘\" → 플랫폼별 게시 → 링크·라벨 점검",
+   "id": "short-release",
+   "install": "agent-skills/video-editing/short-release 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill short-release.",
+   "keywords": [
+    "쇼츠",
+    "릴리스",
+    "플랫폼 게시",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "short-release",
+   "priority": "optional",
+   "purpose_ko": "MengTo 비디오 체인. 완성 쇼츠를 인스타·Shorts·TikTok에 릴리스하고 마감 점검(링크·공개범위·라벨·DM)을 하는 스킬. 단일 파일이며 Fil 도구 전제 문구가 있다. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "Fil 도구 전제 문구 있음",
+    "MengTo 비디오 체인 — 묶음 사용 권장"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/short-release/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "완성된 쇼츠를 여러 플랫폼에 릴리스할 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"호버하면 도는 3D 오브젝트 그리드 만들어줘\" → 카드 그리드 구성",
+   "id": "3d-feature-objects",
+   "install": "agent-skills/3d/3d-feature-objects 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill 3d-feature-objects.",
+   "keywords": [
+    "3D",
+    "피처 그리드",
+    "인터랙티브",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "3d-feature-objects",
+   "priority": "optional",
+   "purpose_ko": "MengTo 묶음. 호버 시 회전하는 3D 오브젝트 피처 그리드(HTML 카드용 인터랙티브 일러스트) 스킬. 단일 파일, 데모 포함. 검증 게이트 후보 가능. SkillSpector 10점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "MengTo 묶음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-feature-objects/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "HTML 카드에 인터랙티브 3D 오브젝트를 넣을 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"등고선 지형 지도 만들어줘\" → 릴리프 뷰 구성 → 인터랙션 적용",
+   "id": "interactive-topography",
+   "install": "agent-skills/3d/interactive-topography 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill interactive-topography.",
+   "keywords": [
+    "지형 지도",
+    "인터랙티브",
+    "시각화",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "interactive-topography",
+   "priority": "optional",
+   "purpose_ko": "MengTo 묶음. 등고선 지형 지도+입체 릴리프 뷰(연도 인터랙션·호버 하이라이트·지진 입자 파동) 스킬. 단일 파일, 데모 포함. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "MengTo 묶음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/interactive-topography/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "인터랙티브 지형 지도를 만들 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"호버하면 입자로 흩어지는 효과 넣어줘\" → 입자 분해·재조립 구현",
+   "id": "hover-particle-dissolve",
+   "install": "agent-skills/3d/hover-particle-dissolve 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill hover-particle-dissolve.",
+   "keywords": [
+    "입자 효과",
+    "호버",
+    "3D",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "hover-particle-dissolve",
+   "priority": "optional",
+   "purpose_ko": "MengTo 묶음. 호버 시 3D 표면이 포인터 지점부터 입자로 분해·재조립되는 효과 스킬. 단일 파일, 데모 포함. 검증 게이트 후보 가능. SkillSpector 10점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "MengTo 묶음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/hover-particle-dissolve/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "호버 입자 분해 효과를 넣을 때."
+  },
+  {
+   "category": "ui-design",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"카드에 플래시라이트 효과 넣어줘\" → 그라디언트 테두리 + 포인터 조명 구현",
+   "id": "gradient-border-flashlight",
+   "install": "agent-skills/web-design/gradient-border-flashlight 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill gradient-border-flashlight.",
+   "keywords": [
+    "플래시라이트",
+    "카드",
+    "호버 효과",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "gradient-border-flashlight",
+   "priority": "optional",
+   "purpose_ko": "MengTo 묶음. 포인터 플래시라이트가 카드 그룹 표면과 그라디언트 테두리를 함께 비추는 효과 스킬. 단일 파일, 데모 포함. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "MengTo 묶음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gradient-border-flashlight/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "카드 그룹에 플래시라이트 호버 효과를 넣을 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"스크롤 어안 줌 효과 넣어줘\" → 카메라 전환 구현",
+   "id": "scroll-fisheye-dolly-zoom",
+   "install": "agent-skills/3d/scroll-fisheye-dolly-zoom 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill scroll-fisheye-dolly-zoom.",
+   "keywords": [
+    "카메라",
+    "어안",
+    "스크롤",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "scroll-fisheye-dolly-zoom",
+   "priority": "optional",
+   "purpose_ko": "MengTo 묶음. 스크롤·핀치로 일반 렌즈에서 약한 어안으로 전환되는 카메라(라이더 프레임 고정) 스킬. 단일 파일, 짧다(1,868B). 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "MengTo 묶음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/scroll-fisheye-dolly-zoom/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "스크롤 연동 어안 카메라 효과를 넣을 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"무한 라이딩 배경 만들어줘\" → 패럴랙스 레이어 구성",
+   "id": "endless-riding-parallax",
+   "install": "agent-skills/3d/endless-riding-parallax 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill endless-riding-parallax.",
+   "keywords": [
+    "패럴랙스",
+    "무한 주행",
+    "배경",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "endless-riding-parallax",
+   "priority": "optional",
+   "purpose_ko": "MengTo 묶음. 무한 라이딩 패럴랙스(근경 지면 빠르게·원경 성/산 느리게) 스킬. 단일 파일, 짧다(1,798B). 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "MengTo 묶음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/endless-riding-parallax/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "무한 주행 패럴랙스 배경을 만들 때."
+  },
+  {
+   "category": "game-dev",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"주행 장면에 입자랑 구름 넣어줘\" → 입자·구름층 구성",
+   "id": "ride-particles-and-clouds",
+   "install": "agent-skills/3d/ride-particles-and-clouds 폴더 복사. skills CLI로는 npx skills add https://github.com/MengTo/Skills --skill ride-particles-and-clouds.",
+   "keywords": [
+    "입자",
+    "구름",
+    "주행 연출",
+    "MengTo"
+   ],
+   "license": "MIT",
+   "name": "ride-particles-and-clouds",
+   "priority": "optional",
+   "purpose_ko": "MengTo 묶음. 주행 중 꽃가루·씨앗·비 입자와 3D 구름층 연출 스킬. 단일 파일, 짧다(2,091B). 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗하다.",
+   "requires": [
+    "MengTo 묶음"
+   ],
+   "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/ride-particles-and-clouds/SKILL.md",
+   "source_repo": "MengTo/Skills",
+   "stars": 8677,
+   "when_to_use": "주행 장면에 입자·구름 연출을 넣을 때."
+  },
+  {
+   "category": "ai-ml",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"Gradio 데모 앱 만들어줘\" → 앱 구성 → Space 배포 안내",
+   "id": "huggingface-gradio",
+   "install": "skills/huggingface-gradio 폴더 복사. skills CLI로는 npx skills add https://github.com/huggingface/skills --skill huggingface-gradio.",
+   "keywords": [
+    "Gradio",
+    "Hugging Face",
+    "Space",
+    "데모"
+   ],
+   "license": "Apache-2.0",
+   "name": "huggingface-gradio",
+   "priority": "recommended",
+   "purpose_ko": "Hugging Face 공식 스킬. Gradio 앱·Space 개발 스킬로 gradio 레포에서 동기화된다. 참조 3개 전부 실재. 검증 게이트 후보 가능. SkillSpector 43점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "스캔 커버리지 75.0% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-gradio/SKILL.md",
+   "source_repo": "huggingface/skills",
+   "stars": 11425,
+   "when_to_use": "Gradio 앱이나 Hugging Face Space를 만들 때."
+  },
+  {
+   "category": "ai-ml",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"임베딩 모델 학습시켜줘\" → 데이터 준비 → HF Jobs 학습 → 평가",
+   "id": "train-sentence-transformers",
+   "install": "skills/train-sentence-transformers 폴더 복사. skills CLI로는 npx skills add https://github.com/huggingface/skills --skill train-sentence-transformers.",
+   "keywords": [
+    "sentence-transformers",
+    "임베딩",
+    "학습",
+    "Hugging Face"
+   ],
+   "license": "Apache-2.0",
+   "name": "train-sentence-transformers",
+   "priority": "recommended",
+   "purpose_ko": "Hugging Face 공식 스킬. sentence-transformers 학습 스킬로 sentence-transformers 레포에서 동기화된다. curl | bash 설치 안내가 포함돼 있어 버전 고정 설치가 권장되고, HF Jobs는 유료 플랜·HF_TOKEN 쓰기 권한이 전제다. 참조 27개 중 5개가 게이트 미확인(말줄임표형 경로 — 검증기 절단 가능성)이라 패키지 구조 확인이 필요하다. 검증 게이트 주의 후 후보 가능. SkillSpector 86점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "curl | bash 설치 안내 포함 — 버전 고정 설치 권장",
+    "HF Jobs 유료 플랜·HF_TOKEN 쓰기 권한 전제",
+    "참조 5개 게이트 미확인 — 패키지 구조 확인 필요",
+    "스캔 커버리지 83.9% — 미검사 영역 있음"
+   ],
+   "skill_md_url": "https://github.com/huggingface/skills/blob/main/skills/train-sentence-transformers/SKILL.md",
+   "source_repo": "huggingface/skills",
+   "stars": 11425,
+   "when_to_use": "sentence-transformers 모델을 학습시킬 때."
+  },
+  {
+   "category": "security",
+   "citation_sources": [],
+   "citations": 0,
+   "compatible": [
+    "Claude Code",
+    "Codex"
+   ],
+   "example": "\"이 코드 보안 리뷰해줘\" → 공격 표면 분석 → 위협 모델 → 조치 제안",
+   "id": "claude-security",
+   "install": "plugins/claude-security/skills/claude-security 폴더를 플러그인 구조째 복사. skills CLI로는 npx skills add https://github.com/anthropics/claude-plugins-official --skill claude-security.",
+   "keywords": [
+    "보안",
+    "코드 리뷰",
+    "위협 모델",
+    "Anthropic 공식"
+   ],
+   "license": "Apache-2.0",
+   "name": "claude-security",
+   "priority": "recommended",
+   "purpose_ko": "Anthropic 공식 플러그인(claude-plugins-official)의 보안 스킬. 하위 스킬 6개(hosted·ci-review·install-cli·threat-model·claude-security·attack-surface-analysis) 중 대표 claude-security를 검증했고 나머지 5개도 스캔했다(0~44점). 자격증명 경로 발견은 전부 차단 목록이라 오히려 보호적이다. 참조 scripts/sandbox.py는 스킬 폴더가 아니라 플러그인 루트 scripts/에 실재하므로 플러그인 구조로 가져와야 한다. 검증 게이트 주의 후 후보 가능. SkillSpector 64점이나 CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건.",
+   "requires": [
+    "플러그인 구조로 가져올 것 (scripts/sandbox.py는 플러그인 루트에 있음)",
+    "하위 스킬 6개 중 대표 1건 검증 + 5개 스캔"
+   ],
+   "skill_md_url": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-security/skills/claude-security/SKILL.md",
+   "source_repo": "anthropics/claude-plugins-official",
+   "stars": 48681,
+   "when_to_use": "코드 보안 리뷰·위협 모델링을 할 때."
   }
  ]
 }
