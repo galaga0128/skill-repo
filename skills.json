@@ -5936,8 +5936,8 @@
     "Codex"
    ],
    "example": "\"포스터에 쓸 제목 폰트 골라서 적용해줘\" → fonts.json 조회 → 공식 라이선스 재확인 → 공식 배포처에서 파일 수신 → 적용·검증",
-   "id": "font-db-client",
-   "install": "font-repo의 font-db-client/SKILL.md를 스킬 폴더에 복사. 데이터셋은 raw URL로 조회하므로 별도 설치 없음.",
+   "id": "font-selection-to-implementation",
+   "install": "font-repo의 font-selection-to-implementation/SKILL.md를 스킬 폴더에 복사. 데이터셋은 raw URL로 조회하므로 별도 설치 없음. (구 font-db-client에서 이름 변경)",
    "keywords": [
     "폰트",
     "한글 폰트",
@@ -5946,11 +5946,11 @@
     "font"
    ],
    "license": "MIT",
-   "name": "font-db-client",
+   "name": "font-selection-to-implementation",
    "priority": "recommended",
-   "purpose_ko": "상업용 무료 한글 폰트 데이터셋(fonts.json, Google 한글 38 + 공공데이터 검증 244패밀리)을 조회해 용도에 맞는 폰트를 고르고, 사용 전 공식 페이지에서 라이선스 변경 여부를 재확인한 뒤 공식 배포처에서 파일을 받아 적용·검증하는 스킬. 폰트 미리보기 사이트의 선택 정보(font_id·역할·굵기) 수신, 보류 후보(held_fonts) 제외, 굵기 불일치 판정 포함. 자사 제작 스킬. 검증 게이트 후보 가능, SkillSpector 0점.",
+   "purpose_ko": "상업용 무료 한글 폰트 데이터셋(fonts.json, Google 한글 38 + 공공데이터 검증 244패밀리)을 조회해 용도에 맞는 폰트를 고르고, 사용 전 공식 페이지에서 라이선스 변경 여부를 재확인한 뒤 공식 배포처에서 파일을 받아 적용·검증하는 스킬. 폰트 미리보기 사이트의 선택 정보(font_id·역할·굵기) 수신, 보류 후보(held_fonts) 제외, 굵기 불일치 판정 포함. 자사 제작 스킬 (구 font-db-client에서 이름 변경). 검증 게이트 후보 가능, SkillSpector 0점.",
    "requires": [],
-   "skill_md_url": "https://github.com/galaga0128/font-repo/blob/main/font-db-client/SKILL.md",
+   "skill_md_url": "https://github.com/galaga0128/font-repo/blob/main/font-selection-to-implementation/SKILL.md",
    "source_repo": "galaga0128/font-repo",
    "stars": 0,
    "when_to_use": "상업 콘텐츠(영상·이미지·웹툰·웹)에 쓸 한글 폰트를 찾거나, 특정 폰트의 상업 사용 가능 여부를 확인하거나, 미리보기 사이트에서 고른 폰트를 실제 작업에 적용할 때."
