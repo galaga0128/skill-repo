@@ -110,7 +110,7 @@
     "citations_note": "citations는 우리 DB가 수집한 출처에서 해당 스킬을 언급·추천한 외부 출처 수(출처당 1회, 자신의 홈 레포 제외, 전 세계 인용 횟수 아님).",
     "citations_updated": "2026-11-09",
     "evaluation_note": "별점(5점 만점)은 어떤 출처에서도 확인되지 않아 지어내지 않음. evaluation은 스타 수(레포 전체 수치)·최근 활동·중복 추천·장단점으로 신뢰도 높음/보통/낮음과 총평(추천/보통/주의)을 매김. 25개 핵심 스킬에만 있음.",
-    "notes": "2026-12-07 주간 갱신(v1.30): 신규 등록 0건 — 게이트 통과 후보 127건(주요 소스 49건·발견 출처 64건·유튜브 14건)은 SkillSpector 스캔 대기(스캔 허용은 등록 승인이 아님, 사용자 선택 후 스캔·원문 확인·선별 등록). 스타 수 갱신: 주요 소스 19개 레포 + addyosmani/agent-skills(★123,068)·diagram-design(★79,905)·100x(★4,828)·janestreet(★17,248)·PaperSearch(★724). 참조 자료 +2건(references.json v1.3): awesome-prompts(GPL-3.0, ★9,400)·awesome-image-video-prompts(GPL-3.0, ★3,673). swarms는 LICENSE 파일 여전히 없어 제외 유지(README MIT 표기만 있음). GeekNews Weekly 385호는 3주째 큐레이션 목록 미취득(크롤본 에세이만, 직접 curl 403). MengTo 신규 37건은 선별 등재 방침상 전량 추가 비권고. 한국 세법·근로기준법·개인정보보호법 전용 스킬 이번 주도 미발견. 2026-12-04 font-selection-to-implementation(구 font-db-client) 제거(v1.29): 사용자 결정으로 스킬 폐기, 폰트 사이트 개선에 집중. 2026-12-04 자사 제작 스킬 font-db-client 등록(v1.28): 상업용 무료 한글 폰트 데이터셋 조회·라이선스 재확인·적용 스킬. 검증 게이트 후보 가능, SkillSpector 0점. 2026-12-01 신규 후보 83건 스캔 완료 후 권장+선택 58건 전부 등록(v1.27, 사용자 선택 \"권장+선택 58건 전부 등록\"): 권장 20건·선택 38건. SkillSpector CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건. 주의 문구 반영(유료 API 키·curl|bash·라이선스 표기·실제 삭제 동작·부분 커버리지 등). edit-video-coleam00은 후보 파일 미등재라 GitHub API로 ★804·MIT 확인. 보류 2건(edit-video-herk 미스캔·seo-geo-agent 러시아어 전용)은 등록하지 않음. 2026-11-30 신규 후보 83건 중 1순위 6개 스캔 완료 후 등록(v1.26, 사용자 선택 \"둘 다 해줘\"): i-have-adhd·opengame· sciwrite·dashboard-design·graphify·book-to-skill. SkillSpector: i-have-adhd 0·opengame 0·sciwrite 21·dashboard-design 32·graphify 100·book-to-skill 100, HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0. 나머지 61건 스캔 재개 중. 2026-11-30 권장 5건 등록(v1.25, 사용자 선택 '권장 5건만 등록'): fast-anything(★1,889)·openmotion(★15,322)·launch-review(★10,069)·hf-mem(★11,383)·claude-trading-skills(컬렉션 74개, ★7,790). 11-23 게이트 통과 + 11-30 SkillSpector 스캔 실제 리스크 0건(fast-anything 0점·launch-review 13점·hf-mem 6점·openmotion 40점·claude-trading 최대 100점이나 전부 과탐/본질 기능). 주의 문구 반영(openmotion 원격 클라우드 MCP 연결·claude-trading 벤더 API 키·미국 시장 중심·launch-review 플러그인 설정 필요). 스캔 백로그는 109건에서 5건 해소. 2026-11-30 주간 갱신(v1.24): 신규 등록 0건 — SkillSpector 스캔이 실행 위험 검사로 보류 중이고 사용자 확인이 없어 게이트 통과 후보를 전부 이월(이전 26건 + 이번 주 신규 83건 = 스캔 대기 109건). 스타 수만 갱신(주요 소스 15개 레포, 약 90개 항목 — anthropics/skills ★202,330, obra/superpowers ★329,878 등). swarms는 README에 MIT 표기가 생겼으나 LICENSE 파일이 없어 게이트 FAIL, 제외 유지(★252). GeekNews Weekly 386호 스킬 후보 0건, 385호는 큐레이션 목록 미취득으로 다음 주 재확인. 참조 자료 +2건(references.json v1.2, 7개): openapi-directory(CC0), awesome-ai-system-prompts(MIT). 2026-11-24 9건 추가(v1.23, 사용자 선택 '9건 전부 등록'): ffmpeg-skill(★9,711, recommended)·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건(bradfrost-skills·boring-marketing-skills·graphed-marketing-skills·vane-gpt-image-skills). 11-23 게이트 통과 + SkillSpector 실제 리스크 0건(스캔·원문 확인 완료). 주의 문구 7건 항목에 반영(ffmpeg 버전 고정 설치·material-design-3-ui curl|bash·bradfrost 훅 병합·graphed CLI 로그인·클라우드 배포·boring 벤더 API 키·vane update_skills.py 재실행·boring 참조 1개 미확인). skill-finder ★1로 신뢰도 낮음 명시. ffmpeg 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 2026-11-24 k-skill 잔여 3개 추가(v1.22, 사용자 선택 \"2건 + localdata\"): korean-jangbu-for(업스트림 Apache-2.0)·popbill·localdata-business-status. 게이트 전부 주의 후 후보 가능(스텁). SkillSpector: jangbu 56·popbill 65·localdata 38, HIGH 전수 확인 결과 전부 과탐으로 실제 리스크 0. 2026-11-23 주간 갱신(v1.21): 신규 6개 — rust-anything(upstar 주간 1위, ★7,993, recommended)·tarot(중국어 전용, life 카테고리 신설)·antialgorithm·inference-optimisation·brief2mp4·unslop-ui. 발견 출처 15건 스캔 전부 완료(실제 리스크 0건) — v1.21에는 그중 6건만 등록하고 나머지 9건(ffmpeg-skill·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건)은 원문 검토 완료 상태로 다음 주 등록 검토(주의 문구 7건). 나머지 후보 26건(주요 소스 21건 + 부모 검증 5건)은 클론·스캔 과정의 실행 위험(execution-risk) 보안 검사 차단으로 스캔 미완료 — 사용자 확인 후 다음 주에 재개. ffmpeg-skill은 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 미결: swarms 라이선스 여전히 없음(제외 유지, ★250). k-skill 3종 클론 방식 재스캔 완료 — 11-20과 점수·발견 완전 동일(45/38/45, 실제 리스크 0). GeekNews Weekly 384호 확인(스킬 후보 0건), 385호는 다음 주. upstar 지난주 1위 레포는 식별 불가로 종결. System-Prompt-Library는 라이선스 미명시로 참조 자료 등록 불가. react-native-guidelines 항목 이름·경로 정정(vercel-react-native-skills). k-skill 컬렉션 135개→134개(SKILL.md 실측)·★8,490. 2026-11-20 디자인팀·어도비 계열 6개 추가(v1.20, 사용자 선택 — MCP 서버 5개는 제외): logo-design(★7,373, recommended)·after-effects(aedev)·aftereffects-cli·aftereffects-declarative·adobe-products·adobe-plugin-development. 검증 게이트 통과(4개 전 항목 PASS, 2개 이름 표기 WARN만). SkillSpector: logo-design 100·after-effects 100·adobe-plugin-development 76은 HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0, 나머지 3개 0점. after-effects(aedev)는 macOS 전용. 2026-11-20 k-skill 개별 스킬 3개 추가(v1.19, 사용자 승인): nts-tax-delinquency·biz-health-check(business)·korean-law-search(legal — 한국 법령 검색 갭 해소). 셋 다 검증 게이트 주의 후 후보 가능·SkillSpector 38점(HIGH 2건 스텁 기인, 실제 리스크 0). 스캔은 클론 실패로 API+raw 27파일 기준 — 월요일 갱신 때 클론 방식 재확인 예정. 2026-11-20 skills.rest 사전 테스트로 검증한 3개 추가(v1.18): prowler·prowler-compliance(prowler-cloud/prowler, Apache-2.0, 검증 전 항목 PASS·SkillSpector 0점 — 단 skills.rest 설명과 달리 클라우드 스캔 사용법이 아닌 Prowler 개발용), nts-business-registration(NomaDamas/k-skill 개별 스킬 첫 등재, MIT, 스텁+프록시 주의, SkillSpector 38점 HIGH 2건은 스텁 구조 기인). naver-shopping-search는 레포에 폴더가 없어 제외. 2026-11-16 주간 갱신(v1.17): 신규 26개. mcpcheck 경유 19개 스타 수 GitHub API로 재확인 완료(xcstrings-localize 2·asc-localize-metadata 1138 채움, srt-translate 0이 실제 값). azure 3종 GitHub Copilot 호환 확정(미확정 문구 제거). swarms 라이선스 여전히 없음(제외 유지). ainiee-translate·translate-docs는 AGPL-3.0. GeekNews 11-09~15 구간은 RSS·Weekly 커버 불가로 미확인. upstar 주간 1위 레포 이름 추출 누락(미확인). GitHub Search topic:agent-skills 신규 2,004건 중 GitHub-Copilot-app 스팸 클러스터 22개 이상 오염.",
+    "notes": "2026-12-14 주간 갱신(v1.31): 신규 등록 0건 — 게이트 통과 후보 111건(주요 소스 65건·발견 출처 41건·유튜브 5건)은 SkillSpector 스캔 대기(스캔 허용은 등록 승인이 아님, 사용자 선택 후 스캔·원문 확인·선별 등록). 누적 스캔 대기 238건(지난주 127건+이번 주 111건), 스캔 완료 후 등록 보류 21건 별도, 총 백로그 259건. 스타 수 갱신: 주요 소스 18개 레포 + SkillSpector(★29,638)·100x(★6,797)·leanrea(★5,505)·agent-browser(★56,226)·modern-web-guidance(★30,520). 참조 자료 +3건(references.json v1.4, 12개): awesome-freellm-apis(MIT, ★6,716)·awesome-harness-engineering(CC0, ★5,362)·awesome-context-engineering(MIT, ★3,346, 6.5개월 정체 주의). swarms는 LICENSE 파일 여전히 없어 제외 유지(★251, README MIT 표기만 있음). GeekNews Weekly 385호 큐레이션 목록 4주 만에 원본 취득·전수 확인(신규 후보 0건, Modern Web Guidance는 이미 등재), 388호는 12-14 07:03 KST 기준 미발행이라 다음 주 확인. openai/plugins 신규 8건은 라이선스 없어 게이트 FAIL 제외. MengTo 신규 31건·gtm-skills 27건은 선별 등재 방침상 전량 추가 비권고. 한국 세법·근로기준법·개인정보보호법 전용 스킬 이번 주도 미발견. 2026-12-07 주간 갱신(v1.30): 신규 등록 0건 — 게이트 통과 후보 127건(주요 소스 49건·발견 출처 64건·유튜브 14건)은 SkillSpector 스캔 대기(스캔 허용은 등록 승인이 아님, 사용자 선택 후 스캔·원문 확인·선별 등록). 스타 수 갱신: 주요 소스 19개 레포 + addyosmani/agent-skills(★123,068)·diagram-design(★79,905)·100x(★4,828)·janestreet(★17,248)·PaperSearch(★724). 참조 자료 +2건(references.json v1.3): awesome-prompts(GPL-3.0, ★9,400)·awesome-image-video-prompts(GPL-3.0, ★3,673). swarms는 LICENSE 파일 여전히 없어 제외 유지(README MIT 표기만 있음). GeekNews Weekly 385호는 3주째 큐레이션 목록 미취득(크롤본 에세이만, 직접 curl 403). MengTo 신규 37건은 선별 등재 방침상 전량 추가 비권고. 한국 세법·근로기준법·개인정보보호법 전용 스킬 이번 주도 미발견. 2026-12-04 font-selection-to-implementation(구 font-db-client) 제거(v1.29): 사용자 결정으로 스킬 폐기, 폰트 사이트 개선에 집중. 2026-12-04 자사 제작 스킬 font-db-client 등록(v1.28): 상업용 무료 한글 폰트 데이터셋 조회·라이선스 재확인·적용 스킬. 검증 게이트 후보 가능, SkillSpector 0점. 2026-12-01 신규 후보 83건 스캔 완료 후 권장+선택 58건 전부 등록(v1.27, 사용자 선택 \"권장+선택 58건 전부 등록\"): 권장 20건·선택 38건. SkillSpector CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건. 주의 문구 반영(유료 API 키·curl|bash·라이선스 표기·실제 삭제 동작·부분 커버리지 등). edit-video-coleam00은 후보 파일 미등재라 GitHub API로 ★804·MIT 확인. 보류 2건(edit-video-herk 미스캔·seo-geo-agent 러시아어 전용)은 등록하지 않음. 2026-11-30 신규 후보 83건 중 1순위 6개 스캔 완료 후 등록(v1.26, 사용자 선택 \"둘 다 해줘\"): i-have-adhd·opengame· sciwrite·dashboard-design·graphify·book-to-skill. SkillSpector: i-have-adhd 0·opengame 0·sciwrite 21·dashboard-design 32·graphify 100·book-to-skill 100, HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0. 나머지 61건 스캔 재개 중. 2026-11-30 권장 5건 등록(v1.25, 사용자 선택 '권장 5건만 등록'): fast-anything(★1,889)·openmotion(★15,322)·launch-review(★10,069)·hf-mem(★11,383)·claude-trading-skills(컬렉션 74개, ★7,790). 11-23 게이트 통과 + 11-30 SkillSpector 스캔 실제 리스크 0건(fast-anything 0점·launch-review 13점·hf-mem 6점·openmotion 40점·claude-trading 최대 100점이나 전부 과탐/본질 기능). 주의 문구 반영(openmotion 원격 클라우드 MCP 연결·claude-trading 벤더 API 키·미국 시장 중심·launch-review 플러그인 설정 필요). 스캔 백로그는 109건에서 5건 해소. 2026-11-30 주간 갱신(v1.24): 신규 등록 0건 — SkillSpector 스캔이 실행 위험 검사로 보류 중이고 사용자 확인이 없어 게이트 통과 후보를 전부 이월(이전 26건 + 이번 주 신규 83건 = 스캔 대기 109건). 스타 수만 갱신(주요 소스 15개 레포, 약 90개 항목 — anthropics/skills ★202,330, obra/superpowers ★329,878 등). swarms는 README에 MIT 표기가 생겼으나 LICENSE 파일이 없어 게이트 FAIL, 제외 유지(★252). GeekNews Weekly 386호 스킬 후보 0건, 385호는 큐레이션 목록 미취득으로 다음 주 재확인. 참조 자료 +2건(references.json v1.2, 7개): openapi-directory(CC0), awesome-ai-system-prompts(MIT). 2026-11-24 9건 추가(v1.23, 사용자 선택 '9건 전부 등록'): ffmpeg-skill(★9,711, recommended)·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건(bradfrost-skills·boring-marketing-skills·graphed-marketing-skills·vane-gpt-image-skills). 11-23 게이트 통과 + SkillSpector 실제 리스크 0건(스캔·원문 확인 완료). 주의 문구 7건 항목에 반영(ffmpeg 버전 고정 설치·material-design-3-ui curl|bash·bradfrost 훅 병합·graphed CLI 로그인·클라우드 배포·boring 벤더 API 키·vane update_skills.py 재실행·boring 참조 1개 미확인). skill-finder ★1로 신뢰도 낮음 명시. ffmpeg 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 2026-11-24 k-skill 잔여 3개 추가(v1.22, 사용자 선택 \"2건 + localdata\"): korean-jangbu-for(업스트림 Apache-2.0)·popbill·localdata-business-status. 게이트 전부 주의 후 후보 가능(스텁). SkillSpector: jangbu 56·popbill 65·localdata 38, HIGH 전수 확인 결과 전부 과탐으로 실제 리스크 0. 2026-11-23 주간 갱신(v1.21): 신규 6개 — rust-anything(upstar 주간 1위, ★7,993, recommended)·tarot(중국어 전용, life 카테고리 신설)·antialgorithm·inference-optimisation·brief2mp4·unslop-ui. 발견 출처 15건 스캔 전부 완료(실제 리스크 0건) — v1.21에는 그중 6건만 등록하고 나머지 9건(ffmpeg-skill·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건)은 원문 검토 완료 상태로 다음 주 등록 검토(주의 문구 7건). 나머지 후보 26건(주요 소스 21건 + 부모 검증 5건)은 클론·스캔 과정의 실행 위험(execution-risk) 보안 검사 차단으로 스캔 미완료 — 사용자 확인 후 다음 주에 재개. ffmpeg-skill은 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 미결: swarms 라이선스 여전히 없음(제외 유지, ★250). k-skill 3종 클론 방식 재스캔 완료 — 11-20과 점수·발견 완전 동일(45/38/45, 실제 리스크 0). GeekNews Weekly 384호 확인(스킬 후보 0건), 385호는 다음 주. upstar 지난주 1위 레포는 식별 불가로 종결. System-Prompt-Library는 라이선스 미명시로 참조 자료 등록 불가. react-native-guidelines 항목 이름·경로 정정(vercel-react-native-skills). k-skill 컬렉션 135개→134개(SKILL.md 실측)·★8,490. 2026-11-20 디자인팀·어도비 계열 6개 추가(v1.20, 사용자 선택 — MCP 서버 5개는 제외): logo-design(★7,373, recommended)·after-effects(aedev)·aftereffects-cli·aftereffects-declarative·adobe-products·adobe-plugin-development. 검증 게이트 통과(4개 전 항목 PASS, 2개 이름 표기 WARN만). SkillSpector: logo-design 100·after-effects 100·adobe-plugin-development 76은 HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0, 나머지 3개 0점. after-effects(aedev)는 macOS 전용. 2026-11-20 k-skill 개별 스킬 3개 추가(v1.19, 사용자 승인): nts-tax-delinquency·biz-health-check(business)·korean-law-search(legal — 한국 법령 검색 갭 해소). 셋 다 검증 게이트 주의 후 후보 가능·SkillSpector 38점(HIGH 2건 스텁 기인, 실제 리스크 0). 스캔은 클론 실패로 API+raw 27파일 기준 — 월요일 갱신 때 클론 방식 재확인 예정. 2026-11-20 skills.rest 사전 테스트로 검증한 3개 추가(v1.18): prowler·prowler-compliance(prowler-cloud/prowler, Apache-2.0, 검증 전 항목 PASS·SkillSpector 0점 — 단 skills.rest 설명과 달리 클라우드 스캔 사용법이 아닌 Prowler 개발용), nts-business-registration(NomaDamas/k-skill 개별 스킬 첫 등재, MIT, 스텁+프록시 주의, SkillSpector 38점 HIGH 2건은 스텁 구조 기인). naver-shopping-search는 레포에 폴더가 없어 제외. 2026-11-16 주간 갱신(v1.17): 신규 26개. mcpcheck 경유 19개 스타 수 GitHub API로 재확인 완료(xcstrings-localize 2·asc-localize-metadata 1138 채움, srt-translate 0이 실제 값). azure 3종 GitHub Copilot 호환 확정(미확정 문구 제거). swarms 라이선스 여전히 없음(제외 유지). ainiee-translate·translate-docs는 AGPL-3.0. GeekNews 11-09~15 구간은 RSS·Weekly 커버 불가로 미확인. upstar 주간 1위 레포 이름 추출 누락(미확인). GitHub Search topic:agent-skills 신규 2,004건 중 GitHub-Copilot-app 스팸 클러스터 22개 이상 오염.",
     "sources": [
       "anthropics/skills (202,330 stars)",
       "obra/superpowers (329,878 stars)",
@@ -146,9 +146,9 @@
       "2026-11-30 주간 갱신: 주요 소스 17개 레포 + openai/plugins 재확인(신규 후보 21건 게이트 통과, 스캔 보류로 미등록), 발견 출처(HN·GeekNews RSS+Weekly 385·386호·upstar·skills.sh·skills.rest·YouTube 5채널·GitHub Search topic:agent-skills) 후보 46건 게이트 통과(스캔 보류), 이월분(skills.rest 10건·skills.sh 컬렉션 3건·MengTo 7건·book-to-skill·i-have-adhd) 18건 게이트 통과(스캔 보류)"
     ],
     "stars_note": "스타 수는 레포 전체 수치이며 개별 스킬 수치가 아님. 2026-11-16 GitHub API·레포 페이지 직접 확인.",
-    "stars_updated": "2026-12-07",
-    "verified_date": "2026-12-07",
-    "version": "1.30"
+    "stars_updated": "2026-12-14",
+    "verified_date": "2026-12-14",
+    "version": "1.31"
   },
   "skills": [
     {
@@ -178,7 +178,7 @@
       ],
       "skill_md_url": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/main/skills/100x/SKILL.md",
       "source_repo": "DeadInternetStudios/100x-engineer-skill",
-      "stars": 4828,
+      "stars": 6797,
       "when_to_use": "개발 작업을 서브에이전트로 나눠 병렬·단계 실행하고 싶을 때."
     },
     {
@@ -207,7 +207,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-feature-objects/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "HTML 카드에 인터랙티브 3D 오브젝트를 넣을 때."
     },
     {
@@ -629,7 +629,7 @@
       ],
       "skill_md_url": "https://github.com/vercel-labs/agent-browser/blob/main/skills/agent-browser/SKILL.md",
       "source_repo": "vercel-labs/agent-browser",
-      "stars": 49168,
+      "stars": 56226,
       "when_to_use": "브라우저를 자동화해 웹앱을 테스트하거나 데이터를 추출할 때"
     },
     {
@@ -1177,7 +1177,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "API를 REST 원칙에 맞게 다시 설계할 때"
     },
     {
@@ -1263,7 +1263,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "서비스를 헥사고날로 나눌 때"
     },
     {
@@ -1417,7 +1417,7 @@
       ],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "JWT 리프레시 토큰 흐름을 구현할 때"
     },
     {
@@ -1840,7 +1840,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/dengyie/awesome-skills",
       "source_repo": "dengyie/awesome-skills",
-      "stars": 80,
+      "stars": 81,
       "when_to_use": "다음 세션에서 이어서 작업할 때, 결정 기록"
     },
     {
@@ -1962,7 +1962,7 @@
       ],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "오브젝트를 Blender로 모델링할 때"
     },
     {
@@ -2254,7 +2254,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md",
       "source_repo": "obra/superpowers",
-      "stars": 333904,
+      "stars": 337285,
       "when_to_use": "새 기능, 모호한 요구사항을 구체화할 때"
     },
     {
@@ -2429,7 +2429,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-retrofuturistic-3d-worlds/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "레트로퓨처리즘 스타일 3D 월드를 만들 때."
     },
     {
@@ -2460,7 +2460,7 @@
       ],
       "skill_md_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source_repo": "ComposioHQ/awesome-claude-skills",
-      "stars": 81137,
+      "stars": 81588,
       "when_to_use": "Next.js 사이트에 SEO 블로그를 붙일 때"
     },
     {
@@ -2550,7 +2550,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/README.md",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "급여를 낼 수 있을지 현금 포지션을 볼 때"
     },
     {
@@ -2665,7 +2665,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/champion-kit",
       "source_repo": "anthropics/claude-plugins-official",
-      "stars": 49310,
+      "stars": 49812,
       "when_to_use": "회사·팀에 Claude Code 도입을 확산시키고 챔피언 활동을 할 때"
     },
     {
@@ -2759,7 +2759,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/character-turnaround-sheet/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "3D 캐릭터 제작용 턴어라운드 시트를 만들 때."
     },
     {
@@ -2884,7 +2884,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/chrome-extensions/SKILL.md",
       "source_repo": "GoogleChrome/modern-web-guidance",
-      "stars": 17760,
+      "stars": 30520,
       "when_to_use": "크롬 익스텐션을 만들거나 웹스토어에 게시할 때"
     },
     {
@@ -2974,7 +2974,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "Claude API로 구현할 때 최신 스펙 확인"
     },
     {
@@ -3032,7 +3032,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/morning-plant-pulse/SKILL.md",
       "source_repo": "anthropics/claude-plugins-official",
-      "stars": 49310,
+      "stars": 49812,
       "when_to_use": "제조 공장의 견적·품질·생산보고·소싱 업무를 할 때, RFQ부터 견적·CAPA까지 이어지는 작업을 할 때"
     },
     {
@@ -3175,7 +3175,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-security/skills/claude-security/SKILL.md",
       "source_repo": "anthropics/claude-plugins-official",
-      "stars": 49310,
+      "stars": 49812,
       "when_to_use": "코드 보안 리뷰·위협 모델링을 할 때."
     },
     {
@@ -3478,7 +3478,7 @@
       ],
       "skill_md_url": "https://github.com/dengyie/awesome-skills",
       "source_repo": "dengyie/awesome-skills",
-      "stars": 80,
+      "stars": 81,
       "when_to_use": "에이전트가 main을 건드리지 않게 격리하고 싶을 때"
     },
     {
@@ -3508,7 +3508,7 @@
       ],
       "skill_md_url": "https://github.com/openai/plugins/tree/main/plugins/codex-security",
       "source_repo": "openai/plugins",
-      "stars": 8589,
+      "stars": 8729,
       "when_to_use": "Codex로 코드베이스 보안 스캔·취약점 트리아지·보안 패치를 할 때"
     },
     {
@@ -3601,7 +3601,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "직무 급여 밴드가 시장 대비 어떤지 분석할 때"
     },
     {
@@ -3630,7 +3630,7 @@
       ],
       "skill_md_url": "https://github.com/vercel-labs/agent-skills",
       "source_repo": "vercel-labs/agent-skills",
-      "stars": 35549,
+      "stars": 35899,
       "when_to_use": "컴포넌트를 합성 패턴으로 바꿀 때"
     },
     {
@@ -3753,7 +3753,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "제품 랜딩 카피를 쓸 때"
     },
     {
@@ -3783,7 +3783,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "결정을 법률 전문가 관점으로 검토할 때"
     },
     {
@@ -3813,7 +3813,7 @@
       ],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "AI 보조 개발 입문 워크숍 커리큘럼을 만들 때"
     },
     {
@@ -3842,7 +3842,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "신입 교육 과정을 설계할 때"
     },
     {
@@ -3903,7 +3903,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/create-ai-avatar/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "본인(또는 동의한 인물)의 얼굴·목소리로 아바타가 대사를 말하는 영상을 만들 때"
     },
     {
@@ -4036,7 +4036,7 @@
       ],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "학습 목표에 맞는 수업 계획과 실습 활동을 만들 때"
     },
     {
@@ -4065,7 +4065,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "주제 커리큘럼의 선행 연구를 조사할 때"
     },
     {
@@ -4095,7 +4095,7 @@
       ],
       "skill_md_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source_repo": "ComposioHQ/awesome-claude-skills",
-      "stars": 81137,
+      "stars": 81588,
       "when_to_use": "데이터를 D3 인터랙티브 차트로 보여줄 때"
     },
     {
@@ -4426,7 +4426,7 @@
       ],
       "skill_md_url": "https://github.com/vercel-labs/agent-skills",
       "source_repo": "vercel-labs/agent-skills",
-      "stars": 35549,
+      "stars": 35899,
       "when_to_use": "프로젝트를 Vercel에 배포할 때"
     },
     {
@@ -4602,7 +4602,7 @@
       ],
       "skill_md_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "source_repo": "K-Dense-AI/scientific-agent-skills",
-      "stars": 59747,
+      "stars": 60459,
       "when_to_use": "화합물을 EGFR 구조에 DiffDock으로 도킹할 때"
     },
     {
@@ -4634,7 +4634,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/digital-twin/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "본인 얼굴·목소리로 발표 클립·아바타 영상을 만들 때"
     },
     {
@@ -4662,7 +4662,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "긴 문서, 교재, 기획서 같이 쓸 때"
     },
     {
@@ -4714,7 +4714,7 @@
         "last_activity": "2026-07-17",
         "pros": "실제 .docx 생성·편집, 변경추적·주석까지",
         "recommendation_count": "묶음 기준 많음",
-        "stars": 205145,
+        "stars": 207730,
         "stars_note": "레포 전체 수치",
         "trust": "높음",
         "verdict": "추천"
@@ -4735,7 +4735,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "편집 가능한 Word 문서가 필요할 때"
     },
     {
@@ -5132,7 +5132,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/endless-riding-parallax/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "무한 주행 패럴랙스 배경을 만들 때."
     },
     {
@@ -5161,7 +5161,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/financial-services",
       "source_repo": "anthropics/financial-services",
-      "stars": 41715,
+      "stars": 41840,
       "when_to_use": "이번 실적 콜을 분석해 노트 초안을 쓸 때"
     },
     {
@@ -5257,7 +5257,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/dengyie/awesome-skills",
       "source_repo": "dengyie/awesome-skills",
-      "stars": 80,
+      "stars": 81,
       "when_to_use": "로그/증거 기반으로만 고치고 싶을 때, 오판 방지"
     },
     {
@@ -5583,7 +5583,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/financial-services",
       "source_repo": "anthropics/financial-services",
-      "stars": 41715,
+      "stars": 41840,
       "when_to_use": "삼성전자 DCF 모델을 엑셀로 만들 때"
     },
     {
@@ -5612,7 +5612,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "이번 분기 재무제표 초안을 만들 때"
     },
     {
@@ -5949,7 +5949,7 @@
         "last_activity": "2026-09-03",
         "pros": "AI 템플릿 look을 가장 확실히 제거. 설치 수 1.1M으로 레포 내 1위",
         "recommendation_count": "7곳 이상",
-        "stars": 205145,
+        "stars": 207730,
         "stars_note": "레포 전체 수치 (anthropics/skills)",
         "trust": "높음",
         "verdict": "추천"
@@ -5972,7 +5972,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "랜딩페이지, 대시보드 등 AI 티 안 나는 UI를 만들 때"
     },
     {
@@ -6035,7 +6035,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "게임 초반 재미를 피드백할 때"
     },
     {
@@ -6068,7 +6068,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/game-dev-character-model/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "게임·웹 장면용 실사 캐릭터 모델이 필요할 때, 생성한 캐릭터를 리깅·포즈시킬 때"
     },
     {
@@ -6401,7 +6401,7 @@
       ],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "GitOps로 스테이징→운영 승격 파이프라인을 짤 때"
     },
     {
@@ -6431,7 +6431,7 @@
       ],
       "skill_md_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source_repo": "ComposioHQ/awesome-claude-skills",
-      "stars": 81137,
+      "stars": 81588,
       "when_to_use": "오늘 온 견적 메일을 찾아 요약할 때"
     },
     {
@@ -6554,7 +6554,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gradient-border-flashlight/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "카드 그룹에 플래시라이트 호버 효과를 넣을 때."
     },
     {
@@ -6917,7 +6917,7 @@
       ],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "신규 서비스용 Helm 차트를 만들 때"
     },
     {
@@ -7015,7 +7015,7 @@
       ],
       "skill_md_url": "https://github.com/huggingface/skills/blob/main/skills/hf-mem/SKILL.md",
       "source_repo": "huggingface/skills",
-      "stars": 11479,
+      "stars": 11499,
       "when_to_use": "모델이 GPU에 들어가는지, VRAM이 얼마나 필요한지, 어떤 양자화를 고를지 물을 때"
     },
     {
@@ -7072,7 +7072,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/hover-particle-dissolve/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "호버 입자 분해 효과를 넣을 때."
     },
     {
@@ -7131,7 +7131,7 @@
       ],
       "skill_md_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source_repo": "ComposioHQ/awesome-claude-skills",
-      "stars": 81137,
+      "stars": 81588,
       "when_to_use": "신규 리드를 HubSpot에 등록할 때"
     },
     {
@@ -7160,7 +7160,7 @@
       ],
       "skill_md_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-gradio/SKILL.md",
       "source_repo": "huggingface/skills",
-      "stars": 11479,
+      "stars": 11499,
       "when_to_use": "Gradio 앱이나 Hugging Face Space를 만들 때."
     },
     {
@@ -7389,7 +7389,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-3d-character/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "승인된 캐릭터 이미지를 3D 캐릭터로 만들 때."
     },
     {
@@ -7420,7 +7420,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-rigged-character/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "캐릭터 이미지를 리깅된 3D 캐릭터로 만들 때."
     },
     {
@@ -7635,7 +7635,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/interactive-topography/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "인터랙티브 지형 지도를 만들 때."
     },
     {
@@ -7666,7 +7666,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "\"누가 돈을 안 갚았어?\"라고 물을 때, 연체 송장 독촉 메일을 만들고 싶을 때"
     },
     {
@@ -7752,7 +7752,7 @@
       ],
       "skill_md_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source_repo": "ComposioHQ/awesome-claude-skills",
-      "stars": 81137,
+      "stars": 81588,
       "when_to_use": "이번 스프린트 버그 이슈를 만들 때"
     },
     {
@@ -7879,7 +7879,7 @@
       ],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "앱의 Deployment·Service 매니페스트를 만들 때"
     },
     {
@@ -7939,7 +7939,7 @@
       ],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "네임스페이스에 NetworkPolicy를 적용할 때"
     },
     {
@@ -8145,7 +8145,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/landing-page-to-tutorial/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "랜딩페이지 제작 과정을 튜토리얼 영상으로 만들 때."
     },
     {
@@ -8176,7 +8176,7 @@
       ],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "LangChain으로 RAG 앱 구조를 설계할 때"
     },
     {
@@ -8324,7 +8324,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/claude-for-legal/blob/main/product-legal/skills/launch-review/SKILL.md",
       "source_repo": "anthropics/claude-for-legal",
-      "stars": 10189,
+      "stars": 10240,
       "when_to_use": "\"이 기능 출시 검토해줘\", \"법적으로 문제 없어?\"라고 물을 때, PRD나 출시 티켓을 검토할 때"
     },
     {
@@ -8364,7 +8364,7 @@
       ],
       "skill_md_url": "https://github.com/aicodeking/leanrea/blob/main/leanrea/SKILL.md",
       "source_repo": "aicodeking/leanrea",
-      "stars": 3976,
+      "stars": 5505,
       "when_to_use": "출시된 앱·바이너리의 동작 원리, 버전·의존성 추출, 빌드 비교, 기능 재구현을 물을 때. /leanrea로 호출"
     },
     {
@@ -8511,7 +8511,7 @@
       ],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "챗봇 답변 품질을 평가 지표로 측정할 때"
     },
     {
@@ -8757,7 +8757,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/long-video-to-short/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "긴 영상을 쇼츠로 변환할 때 (본인 음성 클론·아바타 전제)."
     },
     {
@@ -9016,7 +9016,7 @@
         "last_activity": "마지막 푸시 2026-09-29",
         "pros": "MCP 서버 흔한 실패 모드를 알고 검증 단계를 갖춘 공식 레시피",
         "recommendation_count": "7곳 이상",
-        "stars": 205145,
+        "stars": 207730,
         "stars_note": "레포 전체 수치",
         "trust": "높음",
         "verdict": "추천"
@@ -9037,7 +9037,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "내부 API용 MCP 서버 만들 때"
     },
     {
@@ -9131,7 +9131,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "모놀리스를 서비스로 나누는 기준을 알릴 때"
     },
     {
@@ -9222,7 +9222,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/model-procedural-3d-cars/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "Three.js로 절차적 자동차 모델을 만들 때."
     },
     {
@@ -9243,7 +9243,7 @@
         "last_activity": "v1.0.0 (2026-11-10)",
         "pros": "Chrome·Edge·Firefox·MDN 공동 관리의 공식 가이드. 주간 +15,032스타로 급상승.",
         "recommendation_count": "2곳(HN 447 pts, upstar 주간 2위)",
-        "stars": 17760,
+        "stars": 30520,
         "stars_note": "레포 전체 수치",
         "trust": "높음",
         "verdict": "추천"
@@ -9271,7 +9271,7 @@
       ],
       "skill_md_url": "https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/SKILL.md",
       "source_repo": "GoogleChrome/modern-web-guidance",
-      "stars": 17760,
+      "stars": 30520,
       "when_to_use": "웹 개발 시 최신 표준·접근성·성능 모범 사례를 따르고 싶을 때, 레거시 패턴을 스캔하고 싶을 때"
     },
     {
@@ -9553,7 +9553,7 @@
       ],
       "skill_md_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source_repo": "ComposioHQ/awesome-claude-skills",
-      "stars": 81137,
+      "stars": 81588,
       "when_to_use": "회의록을 Notion 페이지로 정리할 때"
     },
     {
@@ -9780,7 +9780,7 @@
       ],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry/blob/HEAD/skills/data/odoo-finance-automation/SKILL.md",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "9월 결산을 모든 기관에 대해 닫을 때"
     },
     {
@@ -9963,7 +9963,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "월요일 입사하는 신입 온보딩 계획을 만들 때"
     },
     {
@@ -10449,7 +10449,7 @@
         "last_activity": "2026-02-06",
         "pros": "추출·병합·OCR까지 포괄, 단순 문서 4종 중 가장 빠름",
         "recommendation_count": "묶음 기준 많음",
-        "stars": 205145,
+        "stars": 207730,
         "stars_note": "레포 전체 수치",
         "trust": "보통",
         "verdict": "보통"
@@ -10470,7 +10470,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "PDF 읽기·만들기·스캔 OCR·표 추출"
     },
     {
@@ -10526,7 +10526,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "상반기 평가 초안을 분기 근거랑 같이 정리할 때"
     },
     {
@@ -10996,7 +10996,7 @@
       ],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "도메인 테이블을 설계하고 인덱스를 잡을 때"
     },
     {
@@ -11016,7 +11016,7 @@
         "last_activity": "2026-07-17",
         "pros": "덱 생성·편집·템플릿, 설치 수 248.2K로 4종 중 1위",
         "recommendation_count": "묶음 기준 많음",
-        "stars": 205145,
+        "stars": 207730,
         "stars_note": "레포 전체 수치",
         "trust": "높음",
         "verdict": "추천"
@@ -11038,7 +11038,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "편집 가능한 PPT 덱이 필요할 때"
     },
     {
@@ -11122,7 +11122,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/dengyie/awesome-skills",
       "source_repo": "dengyie/awesome-skills",
-      "stars": 80,
+      "stars": 81,
       "when_to_use": "머지 전 최종 품질 검토"
     },
     {
@@ -11245,7 +11245,7 @@
       ],
       "skill_md_url": "https://github.com/openai/plugins/tree/main/plugins/public-equity-investing",
       "source_repo": "openai/plugins",
-      "stars": 8589,
+      "stars": 8729,
       "when_to_use": "상장사 실적·밸류에이션·투자 아이디어를 Codex로 분석할 때"
     },
     {
@@ -11337,7 +11337,7 @@
       ],
       "skill_md_url": "https://github.com/wshobson/agents",
       "source_repo": "wshobson/agents",
-      "stars": 43285,
+      "stars": 43553,
       "when_to_use": "문서 검색+답변 파이프라인을 구현할 때"
     },
     {
@@ -11396,7 +11396,7 @@
       ],
       "skill_md_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "source_repo": "K-Dense-AI/scientific-agent-skills",
-      "stars": 59747,
+      "stars": 60459,
       "when_to_use": "EGFR 억제제 후보의 구조-활성 관계를 RDKit으로 분석할 때"
     },
     {
@@ -11517,7 +11517,7 @@
       ],
       "skill_md_url": "https://github.com/vercel-labs/agent-skills",
       "source_repo": "vercel-labs/agent-skills",
-      "stars": 35549,
+      "stars": 35899,
       "when_to_use": "React 컴포넌트를 규칙에 맞게 고칠 때"
     },
     {
@@ -11548,7 +11548,7 @@
       ],
       "skill_md_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-native-skills/SKILL.md",
       "source_repo": "vercel-labs/agent-skills",
-      "stars": 35549,
+      "stars": 35899,
       "when_to_use": "RN 앱 애니메이션을 최적화할 때"
     },
     {
@@ -11577,7 +11577,7 @@
       ],
       "skill_md_url": "https://github.com/vercel-labs/agent-skills",
       "source_repo": "vercel-labs/agent-skills",
-      "stars": 35549,
+      "stars": 35899,
       "when_to_use": "페이지 전환에 View Transitions를 넣을 때"
     },
     {
@@ -11643,7 +11643,7 @@
       ],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "도메인의 공개 인프라를 정찰할 때"
     },
     {
@@ -11672,7 +11672,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "계정 대사 차이를 찾아 원인을 추적할 때"
     },
     {
@@ -11701,7 +11701,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "이번 분기 채용 파이프라인 현황을 정리할 때"
     },
     {
@@ -11758,7 +11758,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "계약서를 검토해 위험 조항만 표시할 때"
     },
     {
@@ -11815,7 +11815,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/ride-particles-and-clouds/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "주행 장면에 입자·구름 연출을 넣을 때."
     },
     {
@@ -11969,7 +11969,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/room-short-9x16/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "본인 3D 방 배경으로 쇼츠를 만들 때."
     },
     {
@@ -12136,7 +12136,7 @@
       ],
       "skill_md_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "source_repo": "K-Dense-AI/scientific-agent-skills",
-      "stars": 59747,
+      "stars": 60459,
       "when_to_use": "10X 싱글셀 데이터를 Scanpy로 QC하고 세포 유형을 나눌 때"
     },
     {
@@ -12256,7 +12256,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/scroll-fisheye-dolly-zoom/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "스크롤 연동 어안 카메라 효과를 넣을 때."
     },
     {
@@ -12611,7 +12611,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/short-release/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "완성된 쇼츠를 여러 플랫폼에 릴리스할 때."
     },
     {
@@ -12700,7 +12700,7 @@
         "last_activity": "레포 마지막 커밋 2026-10-09",
         "pros": "공식 스킬 작성 출발점. 실측 106줄 SKILL.md 약 1분 15초 생성",
         "recommendation_count": "8곳 이상",
-        "stars": 205145,
+        "stars": 207730,
         "stars_note": "레포 전체 수치",
         "trust": "높음",
         "verdict": "추천"
@@ -12722,7 +12722,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "반복 업무를 재사용 가능한 스킬로 만들 때"
     },
     {
@@ -12783,7 +12783,7 @@
       ],
       "skill_md_url": "https://github.com/majiayu000/claude-skill-registry",
       "source_repo": "majiayu000/claude-skill-registry",
-      "stars": 758,
+      "stars": 767,
       "when_to_use": "영상 편집용 스킬을 찾아 스택을 짤 때"
     },
     {
@@ -12881,7 +12881,7 @@
       ],
       "skill_md_url": "https://github.com/NVIDIA/SkillSpector/blob/main/skills/skill-inspector/SKILL.md",
       "source_repo": "NVIDIA/SkillSpector",
-      "stars": 24547,
+      "stars": 29638,
       "when_to_use": "새 스킬을 설치하기 전, 특히 출처가 낯선 스킬·스크립트 포함 스킬·MCP 스킬을 도입할 때. 낮은 점수는 '발견된 게 없다'는 뜻이지 안전 보장이 아님."
     },
     {
@@ -12911,7 +12911,7 @@
       ],
       "skill_md_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source_repo": "ComposioHQ/awesome-claude-skills",
-      "stars": 81137,
+      "stars": 81588,
       "when_to_use": "마케팅 채널에 오늘 회의 요약을 보낼 때"
     },
     {
@@ -13205,7 +13205,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "이번 주 운영 현황 보고서를 쓸 때"
     },
     {
@@ -13387,7 +13387,7 @@
       ],
       "skill_md_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source_repo": "ComposioHQ/awesome-claude-skills",
-      "stars": 81137,
+      "stars": 81588,
       "when_to_use": "이번 달 Stripe 결제 내역을 정리할 때"
     },
     {
@@ -13468,7 +13468,7 @@
         "last_activity": "v7.0.1 (2026-10-21)",
         "pros": "브레인스토밍→설계→계획→TDD→실행→리뷰 7단계 자동 발동으로 긴 작업을 이탈 없이 진행",
         "recommendation_count": "5곳 이상",
-        "stars": 333904,
+        "stars": 337285,
         "stars_note": "레포 전체 수치",
         "trust": "높음",
         "verdict": "추천"
@@ -13494,7 +13494,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/obra/superpowers",
       "source_repo": "obra/superpowers",
-      "stars": 333904,
+      "stars": 337285,
       "when_to_use": "새 기능 개발, 큰 변경, 체계적으로 개발하고 싶을 때"
     },
     {
@@ -13571,7 +13571,7 @@
         "last_activity": "v7.0.1 (2026-10-21)",
         "pros": "재현→원인 추적→가설 검증→수정 4단계로 증상 패치 방지",
         "recommendation_count": "3곳",
-        "stars": 333904,
+        "stars": 337285,
         "stars_note": "레포 전체 수치 (Superpowers 내장)",
         "trust": "높음",
         "verdict": "추천"
@@ -13594,7 +13594,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
       "source_repo": "obra/superpowers",
-      "stars": 333904,
+      "stars": 337285,
       "when_to_use": "간헐적 실패, 상태 버그, 레이스 컨디션 원인 추적"
     },
     {
@@ -13752,7 +13752,7 @@
         "last_activity": "v7.0.1 (2026-10-21)",
         "pros": "테스트 없이 쓴 코드는 삭제하고 다시 쓰게 해 RED-GREEN 강제",
         "recommendation_count": "3곳 이상",
-        "stars": 333904,
+        "stars": 337285,
         "stars_note": "레포 전체 수치 (Superpowers 내장)",
         "trust": "높음",
         "verdict": "추천"
@@ -13773,7 +13773,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md",
       "source_repo": "obra/superpowers",
-      "stars": 333904,
+      "stars": 337285,
       "when_to_use": "기능 구현, 버그 수정 시 테스트부터 만들고 싶을 때"
     },
     {
@@ -13801,7 +13801,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "덱/문서/랜딩 테마를 빠르게 정할 때"
     },
     {
@@ -13857,7 +13857,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/tiktok-post/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "TikTok에 영상을 게시·예약할 때."
     },
     {
@@ -13916,7 +13916,7 @@
       ],
       "skill_md_url": "https://github.com/huggingface/skills/blob/main/skills/train-sentence-transformers/SKILL.md",
       "source_repo": "huggingface/skills",
-      "stars": 11479,
+      "stars": 11499,
       "when_to_use": "sentence-transformers 모델을 학습시킬 때."
     },
     {
@@ -14097,7 +14097,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills",
       "source_repo": "anthropics/knowledge-work-plugins",
-      "stars": 37681,
+      "stars": 38026,
       "when_to_use": "상대방 NDA를 우리 플레이북 기준으로 선별할 때"
     },
     {
@@ -14470,7 +14470,7 @@
       ],
       "skill_md_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/url-to-motion-design/SKILL.md",
       "source_repo": "MengTo/Skills",
-      "stars": 9432,
+      "stars": 10376,
       "when_to_use": "참고 영상의 모션·연출을 내 제품 필름으로 재현하고 싶을 때"
     },
     {
@@ -14561,7 +14561,7 @@
       ],
       "skill_md_url": "https://github.com/vercel-labs/agent-skills",
       "source_repo": "vercel-labs/agent-skills",
-      "stars": 35549,
+      "stars": 35899,
       "when_to_use": "Vercel 앱 로딩 속도를 개선할 때"
     },
     {
@@ -14867,7 +14867,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "인터랙티브 웹 페이지, 대시보드, 미리보기 만들 때"
     },
     {
@@ -14895,7 +14895,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/vercel-labs/agent-skills",
       "source_repo": "vercel-labs/agent-skills",
-      "stars": 35549,
+      "stars": 35899,
       "when_to_use": "랜딩을 디자인 가이드라인에 맞게 다듬을 때"
     },
     {
@@ -14920,7 +14920,7 @@
         "last_activity": "2026-09",
         "pros": "실측에서 모바일 찌그러짐·명암비 등 잡아내고 3회 수정 루프",
         "recommendation_count": "9곳 이상",
-        "stars": 205145,
+        "stars": 207730,
         "stars_note": "레포 전체 수치",
         "trust": "높음",
         "verdict": "추천"
@@ -14945,7 +14945,7 @@
       ],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "만든 웹앱을 직접 열어 테스트하고 싶을 때"
     },
     {
@@ -15028,7 +15028,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/vercel-labs/agent-skills",
       "source_repo": "vercel-labs/agent-skills",
-      "stars": 35549,
+      "stars": 35899,
       "when_to_use": "문서를 가이드라인에 맞게 다시 쓸 때"
     },
     {
@@ -15086,7 +15086,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md",
       "source_repo": "obra/superpowers",
-      "stars": 333904,
+      "stars": 337285,
       "when_to_use": "승인된 설계를 실행 계획으로 바꿀 때"
     },
     {
@@ -15173,7 +15173,7 @@
         "last_activity": "2026-07-17",
         "pros": "수식·서식·차트·피벗, 값 하드코딩 금지 원칙",
         "recommendation_count": "묶음 기준 많음 + Walma 단독 극찬",
-        "stars": 205145,
+        "stars": 207730,
         "stars_note": "레포 전체 수치",
         "trust": "높음",
         "verdict": "추천"
@@ -15195,7 +15195,7 @@
       "requires": [],
       "skill_md_url": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
       "source_repo": "anthropics/skills",
-      "stars": 205145,
+      "stars": 207730,
       "when_to_use": "수식 포함 재무 모델, 엑셀 정리"
     },
     {
