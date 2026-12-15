@@ -10553,7 +10553,7 @@
         "Obsidian",
         "컬렉션 7종 중 defuddle 1종만 스캔 (부분 커버리지)"
       ],
-      "skill_md_url": "https://github.com/obsidianmd/obsidian-skills/blob/main/plugins/obsidian/skills/SKILL.md",
+      "skill_md_url": "https://github.com/obsidianmd/obsidian-skills/blob/main/plugins/obsidian/skills/defuddle/SKILL.md",
       "source_repo": "obsidianmd/obsidian-skills",
       "stars": 56785,
       "when_to_use": "에이전트로 Obsidian 볼트와 오픈 포맷(Bases·Canvas 등)을 다룰 때."
