@@ -110,7 +110,7 @@
     "citations_note": "citations는 우리 DB가 수집한 출처에서 해당 스킬을 언급·추천한 외부 출처 수(출처당 1회, 자신의 홈 레포 제외, 전 세계 인용 횟수 아님).",
     "citations_updated": "2026-11-09",
     "evaluation_note": "별점(5점 만점)은 어떤 출처에서도 확인되지 않아 지어내지 않음. evaluation은 스타 수(레포 전체 수치)·최근 활동·중복 추천·장단점으로 신뢰도 높음/보통/낮음과 총평(추천/보통/주의)을 매김. 25개 핵심 스킬에만 있음.",
-    "notes": "2026-12-15 스캔 백로그 선별 등록(v1.32, 사용자 선택 \"권장+선택 63건 등록\"): 스캔 대기 238건 중 recommended·standard 81건 + priority 미기록 19건 중 standard로 분류한 12건 = 93건 SkillSpector 스캔(완료 83건, CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건) 후 권장 34건·선택 29건 등록. 보류 30건은 후보 skill_path 경로 불일치(20건)·스캔 미완료(10건)로 경로 수정 후 재스캔 필요. optional 138건은 스캔 없이 기록만 유지(2026-12-15 결정 — 앞으로 주간 갱신도 optional은 스캔 백로그에 넣지 않음). 등록 보류 21건은 그대로 유지. 2026-12-14 주간 갱신(v1.31): 신규 등록 0건 — 게이트 통과 후보 111건(주요 소스 65건·발견 출처 41건·유튜브 5건)은 SkillSpector 스캔 대기(스캔 허용은 등록 승인이 아님, 사용자 선택 후 스캔·원문 확인·선별 등록). 누적 스캔 대기 238건(지난주 127건+이번 주 111건), 스캔 완료 후 등록 보류 21건 별도, 총 백로그 259건. 스타 수 갱신: 주요 소스 18개 레포 + SkillSpector(★29,638)·100x(★6,797)·leanrea(★5,505)·agent-browser(★56,226)·modern-web-guidance(★30,520). 참조 자료 +3건(references.json v1.4, 12개): awesome-freellm-apis(MIT, ★6,716)·awesome-harness-engineering(CC0, ★5,362)·awesome-context-engineering(MIT, ★3,346, 6.5개월 정체 주의). swarms는 LICENSE 파일 여전히 없어 제외 유지(★251, README MIT 표기만 있음). GeekNews Weekly 385호 큐레이션 목록 4주 만에 원본 취득·전수 확인(신규 후보 0건, Modern Web Guidance는 이미 등재), 388호는 12-14 07:03 KST 기준 미발행이라 다음 주 확인. openai/plugins 신규 8건은 라이선스 없어 게이트 FAIL 제외. MengTo 신규 31건·gtm-skills 27건은 선별 등재 방침상 전량 추가 비권고. 한국 세법·근로기준법·개인정보보호법 전용 스킬 이번 주도 미발견. 2026-12-07 주간 갱신(v1.30): 신규 등록 0건 — 게이트 통과 후보 127건(주요 소스 49건·발견 출처 64건·유튜브 14건)은 SkillSpector 스캔 대기(스캔 허용은 등록 승인이 아님, 사용자 선택 후 스캔·원문 확인·선별 등록). 스타 수 갱신: 주요 소스 19개 레포 + addyosmani/agent-skills(★123,068)·diagram-design(★79,905)·100x(★4,828)·janestreet(★17,248)·PaperSearch(★724). 참조 자료 +2건(references.json v1.3): awesome-prompts(GPL-3.0, ★9,400)·awesome-image-video-prompts(GPL-3.0, ★3,673). swarms는 LICENSE 파일 여전히 없어 제외 유지(README MIT 표기만 있음). GeekNews Weekly 385호는 3주째 큐레이션 목록 미취득(크롤본 에세이만, 직접 curl 403). MengTo 신규 37건은 선별 등재 방침상 전량 추가 비권고. 한국 세법·근로기준법·개인정보보호법 전용 스킬 이번 주도 미발견. 2026-12-04 font-selection-to-implementation(구 font-db-client) 제거(v1.29): 사용자 결정으로 스킬 폐기, 폰트 사이트 개선에 집중. 2026-12-04 자사 제작 스킬 font-db-client 등록(v1.28): 상업용 무료 한글 폰트 데이터셋 조회·라이선스 재확인·적용 스킬. 검증 게이트 후보 가능, SkillSpector 0점. 2026-12-01 신규 후보 83건 스캔 완료 후 권장+선택 58건 전부 등록(v1.27, 사용자 선택 \"권장+선택 58건 전부 등록\"): 권장 20건·선택 38건. SkillSpector CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건. 주의 문구 반영(유료 API 키·curl|bash·라이선스 표기·실제 삭제 동작·부분 커버리지 등). edit-video-coleam00은 후보 파일 미등재라 GitHub API로 ★804·MIT 확인. 보류 2건(edit-video-herk 미스캔·seo-geo-agent 러시아어 전용)은 등록하지 않음. 2026-11-30 신규 후보 83건 중 1순위 6개 스캔 완료 후 등록(v1.26, 사용자 선택 \"둘 다 해줘\"): i-have-adhd·opengame· sciwrite·dashboard-design·graphify·book-to-skill. SkillSpector: i-have-adhd 0·opengame 0·sciwrite 21·dashboard-design 32·graphify 100·book-to-skill 100, HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0. 나머지 61건 스캔 재개 중. 2026-11-30 권장 5건 등록(v1.25, 사용자 선택 '권장 5건만 등록'): fast-anything(★1,889)·openmotion(★15,322)·launch-review(★10,069)·hf-mem(★11,383)·claude-trading-skills(컬렉션 74개, ★7,790). 11-23 게이트 통과 + 11-30 SkillSpector 스캔 실제 리스크 0건(fast-anything 0점·launch-review 13점·hf-mem 6점·openmotion 40점·claude-trading 최대 100점이나 전부 과탐/본질 기능). 주의 문구 반영(openmotion 원격 클라우드 MCP 연결·claude-trading 벤더 API 키·미국 시장 중심·launch-review 플러그인 설정 필요). 스캔 백로그는 109건에서 5건 해소. 2026-11-30 주간 갱신(v1.24): 신규 등록 0건 — SkillSpector 스캔이 실행 위험 검사로 보류 중이고 사용자 확인이 없어 게이트 통과 후보를 전부 이월(이전 26건 + 이번 주 신규 83건 = 스캔 대기 109건). 스타 수만 갱신(주요 소스 15개 레포, 약 90개 항목 — anthropics/skills ★202,330, obra/superpowers ★329,878 등). swarms는 README에 MIT 표기가 생겼으나 LICENSE 파일이 없어 게이트 FAIL, 제외 유지(★252). GeekNews Weekly 386호 스킬 후보 0건, 385호는 큐레이션 목록 미취득으로 다음 주 재확인. 참조 자료 +2건(references.json v1.2, 7개): openapi-directory(CC0), awesome-ai-system-prompts(MIT). 2026-11-24 9건 추가(v1.23, 사용자 선택 '9건 전부 등록'): ffmpeg-skill(★9,711, recommended)·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건(bradfrost-skills·boring-marketing-skills·graphed-marketing-skills·vane-gpt-image-skills). 11-23 게이트 통과 + SkillSpector 실제 리스크 0건(스캔·원문 확인 완료). 주의 문구 7건 항목에 반영(ffmpeg 버전 고정 설치·material-design-3-ui curl|bash·bradfrost 훅 병합·graphed CLI 로그인·클라우드 배포·boring 벤더 API 키·vane update_skills.py 재실행·boring 참조 1개 미확인). skill-finder ★1로 신뢰도 낮음 명시. ffmpeg 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 2026-11-24 k-skill 잔여 3개 추가(v1.22, 사용자 선택 \"2건 + localdata\"): korean-jangbu-for(업스트림 Apache-2.0)·popbill·localdata-business-status. 게이트 전부 주의 후 후보 가능(스텁). SkillSpector: jangbu 56·popbill 65·localdata 38, HIGH 전수 확인 결과 전부 과탐으로 실제 리스크 0. 2026-11-23 주간 갱신(v1.21): 신규 6개 — rust-anything(upstar 주간 1위, ★7,993, recommended)·tarot(중국어 전용, life 카테고리 신설)·antialgorithm·inference-optimisation·brief2mp4·unslop-ui. 발견 출처 15건 스캔 전부 완료(실제 리스크 0건) — v1.21에는 그중 6건만 등록하고 나머지 9건(ffmpeg-skill·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건)은 원문 검토 완료 상태로 다음 주 등록 검토(주의 문구 7건). 나머지 후보 26건(주요 소스 21건 + 부모 검증 5건)은 클론·스캔 과정의 실행 위험(execution-risk) 보안 검사 차단으로 스캔 미완료 — 사용자 확인 후 다음 주에 재개. ffmpeg-skill은 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 미결: swarms 라이선스 여전히 없음(제외 유지, ★250). k-skill 3종 클론 방식 재스캔 완료 — 11-20과 점수·발견 완전 동일(45/38/45, 실제 리스크 0). GeekNews Weekly 384호 확인(스킬 후보 0건), 385호는 다음 주. upstar 지난주 1위 레포는 식별 불가로 종결. System-Prompt-Library는 라이선스 미명시로 참조 자료 등록 불가. react-native-guidelines 항목 이름·경로 정정(vercel-react-native-skills). k-skill 컬렉션 135개→134개(SKILL.md 실측)·★8,490. 2026-11-20 디자인팀·어도비 계열 6개 추가(v1.20, 사용자 선택 — MCP 서버 5개는 제외): logo-design(★7,373, recommended)·after-effects(aedev)·aftereffects-cli·aftereffects-declarative·adobe-products·adobe-plugin-development. 검증 게이트 통과(4개 전 항목 PASS, 2개 이름 표기 WARN만). SkillSpector: logo-design 100·after-effects 100·adobe-plugin-development 76은 HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0, 나머지 3개 0점. after-effects(aedev)는 macOS 전용. 2026-11-20 k-skill 개별 스킬 3개 추가(v1.19, 사용자 승인): nts-tax-delinquency·biz-health-check(business)·korean-law-search(legal — 한국 법령 검색 갭 해소). 셋 다 검증 게이트 주의 후 후보 가능·SkillSpector 38점(HIGH 2건 스텁 기인, 실제 리스크 0). 스캔은 클론 실패로 API+raw 27파일 기준 — 월요일 갱신 때 클론 방식 재확인 예정. 2026-11-20 skills.rest 사전 테스트로 검증한 3개 추가(v1.18): prowler·prowler-compliance(prowler-cloud/prowler, Apache-2.0, 검증 전 항목 PASS·SkillSpector 0점 — 단 skills.rest 설명과 달리 클라우드 스캔 사용법이 아닌 Prowler 개발용), nts-business-registration(NomaDamas/k-skill 개별 스킬 첫 등재, MIT, 스텁+프록시 주의, SkillSpector 38점 HIGH 2건은 스텁 구조 기인). naver-shopping-search는 레포에 폴더가 없어 제외. 2026-11-16 주간 갱신(v1.17): 신규 26개. mcpcheck 경유 19개 스타 수 GitHub API로 재확인 완료(xcstrings-localize 2·asc-localize-metadata 1138 채움, srt-translate 0이 실제 값). azure 3종 GitHub Copilot 호환 확정(미확정 문구 제거). swarms 라이선스 여전히 없음(제외 유지). ainiee-translate·translate-docs는 AGPL-3.0. GeekNews 11-09~15 구간은 RSS·Weekly 커버 불가로 미확인. upstar 주간 1위 레포 이름 추출 누락(미확인). GitHub Search topic:agent-skills 신규 2,004건 중 GitHub-Copilot-app 스팸 클러스터 22개 이상 오염.",
+    "notes": "2026-12-15 재스캔 선별 등록(v1.33, 사용자 선택 \"권장 4건만 등록\"): 오전 스캔 보류 30건 중 대표 스캔 불일치 20건+미스캔 4건=24건을 고친 러너로 재스캔(완료 23건, CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건) 후 권장 4건(improve-ui·generate-design·ads-plan·skill-security)만 등록. 선택 19건은 미등록. archify는 타임아웃 미스캔으로 보류, 타임아웃 5건과 ui-continuity-craft는 미해결. optional 138건은 기록만 유지. 2026-12-15 스캔 백로그 선별 등록(v1.32, 사용자 선택 \"권장+선택 63건 등록\"): 스캔 대기 238건 중 recommended·standard 81건 + priority 미기록 19건 중 standard로 분류한 12건 = 93건 SkillSpector 스캔(완료 83건, CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건) 후 권장 34건·선택 29건 등록. 보류 30건은 후보 skill_path 경로 불일치(20건)·스캔 미완료(10건)로 경로 수정 후 재스캔 필요. optional 138건은 스캔 없이 기록만 유지(2026-12-15 결정 — 앞으로 주간 갱신도 optional은 스캔 백로그에 넣지 않음). 등록 보류 21건은 그대로 유지. 2026-12-14 주간 갱신(v1.31): 신규 등록 0건 — 게이트 통과 후보 111건(주요 소스 65건·발견 출처 41건·유튜브 5건)은 SkillSpector 스캔 대기(스캔 허용은 등록 승인이 아님, 사용자 선택 후 스캔·원문 확인·선별 등록). 누적 스캔 대기 238건(지난주 127건+이번 주 111건), 스캔 완료 후 등록 보류 21건 별도, 총 백로그 259건. 스타 수 갱신: 주요 소스 18개 레포 + SkillSpector(★29,638)·100x(★6,797)·leanrea(★5,505)·agent-browser(★56,226)·modern-web-guidance(★30,520). 참조 자료 +3건(references.json v1.4, 12개): awesome-freellm-apis(MIT, ★6,716)·awesome-harness-engineering(CC0, ★5,362)·awesome-context-engineering(MIT, ★3,346, 6.5개월 정체 주의). swarms는 LICENSE 파일 여전히 없어 제외 유지(★251, README MIT 표기만 있음). GeekNews Weekly 385호 큐레이션 목록 4주 만에 원본 취득·전수 확인(신규 후보 0건, Modern Web Guidance는 이미 등재), 388호는 12-14 07:03 KST 기준 미발행이라 다음 주 확인. openai/plugins 신규 8건은 라이선스 없어 게이트 FAIL 제외. MengTo 신규 31건·gtm-skills 27건은 선별 등재 방침상 전량 추가 비권고. 한국 세법·근로기준법·개인정보보호법 전용 스킬 이번 주도 미발견. 2026-12-07 주간 갱신(v1.30): 신규 등록 0건 — 게이트 통과 후보 127건(주요 소스 49건·발견 출처 64건·유튜브 14건)은 SkillSpector 스캔 대기(스캔 허용은 등록 승인이 아님, 사용자 선택 후 스캔·원문 확인·선별 등록). 스타 수 갱신: 주요 소스 19개 레포 + addyosmani/agent-skills(★123,068)·diagram-design(★79,905)·100x(★4,828)·janestreet(★17,248)·PaperSearch(★724). 참조 자료 +2건(references.json v1.3): awesome-prompts(GPL-3.0, ★9,400)·awesome-image-video-prompts(GPL-3.0, ★3,673). swarms는 LICENSE 파일 여전히 없어 제외 유지(README MIT 표기만 있음). GeekNews Weekly 385호는 3주째 큐레이션 목록 미취득(크롤본 에세이만, 직접 curl 403). MengTo 신규 37건은 선별 등재 방침상 전량 추가 비권고. 한국 세법·근로기준법·개인정보보호법 전용 스킬 이번 주도 미발견. 2026-12-04 font-selection-to-implementation(구 font-db-client) 제거(v1.29): 사용자 결정으로 스킬 폐기, 폰트 사이트 개선에 집중. 2026-12-04 자사 제작 스킬 font-db-client 등록(v1.28): 상업용 무료 한글 폰트 데이터셋 조회·라이선스 재확인·적용 스킬. 검증 게이트 후보 가능, SkillSpector 0점. 2026-12-01 신규 후보 83건 스캔 완료 후 권장+선택 58건 전부 등록(v1.27, 사용자 선택 \"권장+선택 58건 전부 등록\"): 권장 20건·선택 38건. SkillSpector CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건. 주의 문구 반영(유료 API 키·curl|bash·라이선스 표기·실제 삭제 동작·부분 커버리지 등). edit-video-coleam00은 후보 파일 미등재라 GitHub API로 ★804·MIT 확인. 보류 2건(edit-video-herk 미스캔·seo-geo-agent 러시아어 전용)은 등록하지 않음. 2026-11-30 신규 후보 83건 중 1순위 6개 스캔 완료 후 등록(v1.26, 사용자 선택 \"둘 다 해줘\"): i-have-adhd·opengame· sciwrite·dashboard-design·graphify·book-to-skill. SkillSpector: i-have-adhd 0·opengame 0·sciwrite 21·dashboard-design 32·graphify 100·book-to-skill 100, HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0. 나머지 61건 스캔 재개 중. 2026-11-30 권장 5건 등록(v1.25, 사용자 선택 '권장 5건만 등록'): fast-anything(★1,889)·openmotion(★15,322)·launch-review(★10,069)·hf-mem(★11,383)·claude-trading-skills(컬렉션 74개, ★7,790). 11-23 게이트 통과 + 11-30 SkillSpector 스캔 실제 리스크 0건(fast-anything 0점·launch-review 13점·hf-mem 6점·openmotion 40점·claude-trading 최대 100점이나 전부 과탐/본질 기능). 주의 문구 반영(openmotion 원격 클라우드 MCP 연결·claude-trading 벤더 API 키·미국 시장 중심·launch-review 플러그인 설정 필요). 스캔 백로그는 109건에서 5건 해소. 2026-11-30 주간 갱신(v1.24): 신규 등록 0건 — SkillSpector 스캔이 실행 위험 검사로 보류 중이고 사용자 확인이 없어 게이트 통과 후보를 전부 이월(이전 26건 + 이번 주 신규 83건 = 스캔 대기 109건). 스타 수만 갱신(주요 소스 15개 레포, 약 90개 항목 — anthropics/skills ★202,330, obra/superpowers ★329,878 등). swarms는 README에 MIT 표기가 생겼으나 LICENSE 파일이 없어 게이트 FAIL, 제외 유지(★252). GeekNews Weekly 386호 스킬 후보 0건, 385호는 큐레이션 목록 미취득으로 다음 주 재확인. 참조 자료 +2건(references.json v1.2, 7개): openapi-directory(CC0), awesome-ai-system-prompts(MIT). 2026-11-24 9건 추가(v1.23, 사용자 선택 '9건 전부 등록'): ffmpeg-skill(★9,711, recommended)·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건(bradfrost-skills·boring-marketing-skills·graphed-marketing-skills·vane-gpt-image-skills). 11-23 게이트 통과 + SkillSpector 실제 리스크 0건(스캔·원문 확인 완료). 주의 문구 7건 항목에 반영(ffmpeg 버전 고정 설치·material-design-3-ui curl|bash·bradfrost 훅 병합·graphed CLI 로그인·클라우드 배포·boring 벤더 API 키·vane update_skills.py 재실행·boring 참조 1개 미확인). skill-finder ★1로 신뢰도 낮음 명시. ffmpeg 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 2026-11-24 k-skill 잔여 3개 추가(v1.22, 사용자 선택 \"2건 + localdata\"): korean-jangbu-for(업스트림 Apache-2.0)·popbill·localdata-business-status. 게이트 전부 주의 후 후보 가능(스텁). SkillSpector: jangbu 56·popbill 65·localdata 38, HIGH 전수 확인 결과 전부 과탐으로 실제 리스크 0. 2026-11-23 주간 갱신(v1.21): 신규 6개 — rust-anything(upstar 주간 1위, ★7,993, recommended)·tarot(중국어 전용, life 카테고리 신설)·antialgorithm·inference-optimisation·brief2mp4·unslop-ui. 발견 출처 15건 스캔 전부 완료(실제 리스크 0건) — v1.21에는 그중 6건만 등록하고 나머지 9건(ffmpeg-skill·material-design-3-ui·fable-cheap·skill-finder·stick-scene·컬렉션 4건)은 원문 검토 완료 상태로 다음 주 등록 검토(주의 문구 7건). 나머지 후보 26건(주요 소스 21건 + 부모 검증 5건)은 클론·스캔 과정의 실행 위험(execution-risk) 보안 검사 차단으로 스캔 미완료 — 사용자 확인 후 다음 주에 재개. ffmpeg-skill은 스캔 커버리지 0.0%라 미검사 파일 보장 없음. 미결: swarms 라이선스 여전히 없음(제외 유지, ★250). k-skill 3종 클론 방식 재스캔 완료 — 11-20과 점수·발견 완전 동일(45/38/45, 실제 리스크 0). GeekNews Weekly 384호 확인(스킬 후보 0건), 385호는 다음 주. upstar 지난주 1위 레포는 식별 불가로 종결. System-Prompt-Library는 라이선스 미명시로 참조 자료 등록 불가. react-native-guidelines 항목 이름·경로 정정(vercel-react-native-skills). k-skill 컬렉션 135개→134개(SKILL.md 실측)·★8,490. 2026-11-20 디자인팀·어도비 계열 6개 추가(v1.20, 사용자 선택 — MCP 서버 5개는 제외): logo-design(★7,373, recommended)·after-effects(aedev)·aftereffects-cli·aftereffects-declarative·adobe-products·adobe-plugin-development. 검증 게이트 통과(4개 전 항목 PASS, 2개 이름 표기 WARN만). SkillSpector: logo-design 100·after-effects 100·adobe-plugin-development 76은 HIGH 전수 원문 확인 결과 전부 과탐으로 실제 리스크 0, 나머지 3개 0점. after-effects(aedev)는 macOS 전용. 2026-11-20 k-skill 개별 스킬 3개 추가(v1.19, 사용자 승인): nts-tax-delinquency·biz-health-check(business)·korean-law-search(legal — 한국 법령 검색 갭 해소). 셋 다 검증 게이트 주의 후 후보 가능·SkillSpector 38점(HIGH 2건 스텁 기인, 실제 리스크 0). 스캔은 클론 실패로 API+raw 27파일 기준 — 월요일 갱신 때 클론 방식 재확인 예정. 2026-11-20 skills.rest 사전 테스트로 검증한 3개 추가(v1.18): prowler·prowler-compliance(prowler-cloud/prowler, Apache-2.0, 검증 전 항목 PASS·SkillSpector 0점 — 단 skills.rest 설명과 달리 클라우드 스캔 사용법이 아닌 Prowler 개발용), nts-business-registration(NomaDamas/k-skill 개별 스킬 첫 등재, MIT, 스텁+프록시 주의, SkillSpector 38점 HIGH 2건은 스텁 구조 기인). naver-shopping-search는 레포에 폴더가 없어 제외. 2026-11-16 주간 갱신(v1.17): 신규 26개. mcpcheck 경유 19개 스타 수 GitHub API로 재확인 완료(xcstrings-localize 2·asc-localize-metadata 1138 채움, srt-translate 0이 실제 값). azure 3종 GitHub Copilot 호환 확정(미확정 문구 제거). swarms 라이선스 여전히 없음(제외 유지). ainiee-translate·translate-docs는 AGPL-3.0. GeekNews 11-09~15 구간은 RSS·Weekly 커버 불가로 미확인. upstar 주간 1위 레포 이름 추출 누락(미확인). GitHub Search topic:agent-skills 신규 2,004건 중 GitHub-Copilot-app 스팸 클러스터 22개 이상 오염.",
     "sources": [
       "anthropics/skills (202,330 stars)",
       "obra/superpowers (329,878 stars)",
@@ -148,7 +148,7 @@
     "stars_note": "스타 수는 레포 전체 수치이며 개별 스킬 수치가 아님. 2026-11-16 GitHub API·레포 페이지 직접 확인.",
     "stars_updated": "2026-12-14",
     "verified_date": "2026-12-15",
-    "version": "1.32"
+    "version": "1.33"
   },
   "skills": [
     {
@@ -500,6 +500,35 @@
       "source_repo": "LevyBytes/AI-SKILL-adobe-products",
       "stars": 8,
       "when_to_use": "어도비 제품의 스크립팅·SDK·API 사용법을 확인할 때 (디자인·영상팀 공통)."
+    },
+    {
+      "category": "marketing",
+      "citation_sources": [],
+      "citations": 0,
+      "compatible": [
+        "Claude Code",
+        "Codex"
+      ],
+      "example": "\"신제품 광고 플랜 짜줘\" → 목표·경제성 정리 → 채널·캠페인 구조·예산·측정 계획 작성",
+      "id": "ads-plan",
+      "install": "plugins/paid-ads/skills/ads-plan 폴더를 플러그인 구조째 복사. skills CLI로는 npx skills add https://github.com/AgriciDaniel/claude-ads --skill ads-plan.",
+      "keywords": [
+        "유료 광고",
+        "미디어 플랜",
+        "광고 전략",
+        "마케팅"
+      ],
+      "license": "MIT",
+      "name": "ads-plan",
+      "priority": "recommended",
+      "purpose_ko": "유료 광고 전략 수립 스킬: 목표·경제성·채널·캠페인 구조·예산·측정·실험을 담은 단계별 미디어 플랜 작성. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗함. claude-ads 플러그인 번들(23종) 내 스킬이라 setup 프로필·ads-meta 규칙이 전제이며 단독 동작에는 제한이 있다.",
+      "requires": [
+        "claude-ads 플러그인 번들 (setup 프로필·ads-meta 규칙 전제)"
+      ],
+      "skill_md_url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-plan/SKILL.md",
+      "source_repo": "AgriciDaniel/claude-ads",
+      "stars": 11594,
+      "when_to_use": "유료 광고 미디어 플랜(목표·예산·채널·측정·실험)을 단계별로 세울 때 (마케팅)."
     },
     {
       "category": "video-audio",
@@ -6671,6 +6700,36 @@
         "Claude Code",
         "Codex"
       ],
+      "example": "\"이 화면 Stitch로 디자인 생성해줘\" → Stitch MCP 호출 → 디자인 생성",
+      "id": "generate-design",
+      "install": "plugins/stitch-design/skills/generate-design 폴더를 플러그인 구조째 복사. skills CLI로는 npx skills add https://github.com/google-labs-code/stitch-skills --skill generate-design.",
+      "keywords": [
+        "Stitch",
+        "디자인 생성",
+        "MCP",
+        "디자인팀"
+      ],
+      "license": "Apache-2.0",
+      "name": "generate-design",
+      "priority": "recommended",
+      "purpose_ko": "Stitch MCP 서버용 스킬 라이브러리 16종 중 디자인 생성(대표). Stitch 전제. 검증 게이트 주의 후 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗함. Stitch MCP 서버가 전제이며, frontmatter name(stitch::generate-design)이 폴더명과 불일치한다. 참조 3개 중 1개(assets/...)가 미확인이고 16종 컬렉션 중 대표 1건만 검증됐다.",
+      "requires": [
+        "Stitch MCP 서버",
+        "16종 컬렉션 중 대표 1건만 검증 (부분 커버리지)"
+      ],
+      "skill_md_url": "https://github.com/google-labs-code/stitch-skills/blob/main/plugins/stitch-design/skills/generate-design/SKILL.md",
+      "source_repo": "google-labs-code/stitch-skills",
+      "stars": 16966,
+      "when_to_use": "Stitch MCP로 화면 디자인을 생성할 때 (디자인팀)."
+    },
+    {
+      "category": "ui-design",
+      "citation_sources": [],
+      "citations": 0,
+      "compatible": [
+        "Claude Code",
+        "Codex"
+      ],
       "example": "\"설정 아이콘 만들어줘\" → 스타일 적용 → 아이콘 생성",
       "id": "generate-icons",
       "install": "레포 루트 SKILL.md 복사. skills CLI로는 npx skills add https://github.com/sergiobanhos/generate-icons --skill generate-icons.",
@@ -8254,6 +8313,35 @@
       "source_repo": "mattpocock/skills",
       "stars": 341247,
       "when_to_use": "스펙·티켓을 브랜치·워크트리·서브에이전트로 나눠 구현할 때."
+    },
+    {
+      "category": "ui-design",
+      "citation_sources": [],
+      "citations": 0,
+      "compatible": [
+        "Claude Code",
+        "Codex"
+      ],
+      "example": "\"이 화면 UI 감사해줘\" → 디자인 근거 대조 → 검증된 문제 목록과 구현 계획 작성",
+      "id": "improve-ui",
+      "install": "skills/improve-ui 폴더 복사. skills CLI로는 npx skills add https://github.com/ibelick/skills --skill improve-ui.",
+      "keywords": [
+        "UI 감사",
+        "디자인 리뷰",
+        "구현 계획",
+        "디자인팀"
+      ],
+      "license": "MIT",
+      "name": "improve-ui",
+      "priority": "recommended",
+      "purpose_ko": "기존 제품 화면을 디자인 근거에 비춰 감사하고, 검증된 UI 문제와 구현 계획을 작성하는 스킬. 14종 컬렉션 대표 1건. 검증 게이트 후보 가능. SkillSpector 0점, 발견 0건으로 깨끗함. 14종 컬렉션 중 대표 1건만 검증됐다.",
+      "requires": [
+        "14종 컬렉션 중 대표 1건만 검증 (부분 커버리지)"
+      ],
+      "skill_md_url": "https://github.com/ibelick/skills/blob/main/skills/improve-ui/SKILL.md",
+      "source_repo": "ibelick/skills",
+      "stars": 1737,
+      "when_to_use": "기존 제품 화면의 UI 문제를 디자인 근거로 감사하고 구현 계획을 세울 때 (디자인팀·개발팀)."
     },
     {
       "category": "notes-productivity",
@@ -14128,6 +14216,36 @@
       "source_repo": "majiayu000/claude-skill-registry",
       "stars": 767,
       "when_to_use": "영상 편집용 스킬을 찾아 스택을 짤 때"
+    },
+    {
+      "category": "security",
+      "citation_sources": [],
+      "citations": 0,
+      "compatible": [
+        "Claude Code",
+        "Codex"
+      ],
+      "example": "\"이 스킬 설치해도 안전한지 감사해줘\" → 결정적 스캐너 실행 → 추론 분석으로 위험 판정",
+      "id": "skill-security",
+      "install": "skills/skill-security 폴더 복사. skills CLI로는 npx skills add https://github.com/superagent-ai/skills --skill skill-security.",
+      "keywords": [
+        "스킬 보안 감사",
+        "YARA",
+        "taint 추적",
+        "보안 스캔"
+      ],
+      "license": "MIT",
+      "name": "skill-security",
+      "priority": "recommended",
+      "purpose_ko": "설치·신뢰 전에 AI 에이전트 스킬의 보안 위험을 감사하는 스킬. 결정적 스캐너(정규식·Python AST·taint 추적·YARA) 후 추론 분석. 14종 보안 컬렉션 대표 1건. 검증 게이트 후보 가능. SkillSpector 100점, CRITICAL/HIGH 전수 원문 확인 결과 전부 과탐·설계상 패턴으로 실제 리스크 0건. HIGH 22건은 탐지 패턴·YARA 규칙 문자열 오인으로 실제 리스크 0건이다. 최근 push가 2026-08-15로 활동이 뜸하고, 14종 보안 컬렉션 중 대표 1건만 검증됐다.",
+      "requires": [
+        "Python",
+        "14종 보안 컬렉션 중 대표 1건만 검증 (부분 커버리지)"
+      ],
+      "skill_md_url": "https://github.com/superagent-ai/skills/blob/main/skills/skill-security/SKILL.md",
+      "source_repo": "superagent-ai/skills",
+      "stars": 82,
+      "when_to_use": "설치 전에 외부 스킬의 보안 위험을 감사할 때."
     },
     {
       "category": "video-audio",
